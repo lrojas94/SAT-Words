@@ -12,7 +12,7 @@
     {
         "word": "abbey",
         "type": "n.",
-        "definition": "The group of buildings which collectively form the dwelling-place of a society of        "
+        "definition": "The group of buildings which collectively form the dwelling-place of a society of monks or nuns."
     },
     {
         "word": "abbot",
@@ -27,7 +27,7 @@
     {
         "word": "abdomen",
         "type": "n.",
-        "definition": "In mammals, the visceral cavity between the diaphragm and the pelvic floor; the         "
+        "definition": "In mammals, the visceral cavity between the diaphragm and the pelvic floor; the part of the body containing the digestive and reproductive organs."
     },
     {
         "word": "abdominal",
@@ -147,7 +147,7 @@
     {
         "word": "abridge",
         "type": "v.",
-        "definition": "To make shorter in words, keeping the essential features, leaning out minor          "
+        "definition": "To make shorter in words, keeping the essential features, leaving out minor details."
     },
     {
         "word": "abridgment",
@@ -167,7 +167,7 @@
     {
         "word": "abscess",
         "type": "n.",
-        "definition": "A Collection of pus in a cavity formed within some tissue of the body."
+        "definition": "A collection of pus in a cavity formed within some tissue of the body."
     },
     {
         "word": "abscission",
@@ -352,7 +352,7 @@
     {
         "word": "account",
         "type": "n.",
-        "definition": "A record or statement of receipts and expenditures, or of business          "
+        "definition": "A record or statement of receipts and expenditures, or of business transactions."
     },
     {
         "word": "accouter",
@@ -537,7 +537,7 @@
     {
         "word": "actuary",
         "type": "n.",
-        "definition": "An officer, as of an insurance company, who calculates and states the risks and          "
+        "definition": "An officer, as of an insurance company, who calculates and states the risks and premiums."
     },
     {
         "word": "actuate",
@@ -606,8 +606,8 @@
     },
     {
         "word": "adjacent",
-        "type": "n.",
-        "definition": "That which is near or bordering upon."
+        "type": "adj.",
+        "definition": "Lying near, close, or contiguous; bordering; adjoining."
     },
     {
         "word": "adjudge",
@@ -617,7 +617,7 @@
     {
         "word": "adjunct",
         "type": "n.",
-        "definition": "Something joined to or connected with another thing, but holding a subordinate          "
+        "definition": "Something joined to or connected with another thing, but holding a subordinate position."
     },
     {
         "word": "adjuration",
@@ -747,7 +747,7 @@
     {
         "word": "aerostatics",
         "type": "n.",
-        "definition": "The branch of pneumatics that treats of the equilibrium, pressure, and          "
+        "definition": "The branch of pneumatics that treats of the equilibrium, pressure, and mechanical properties of gases, especially air, at rest."
     },
     {
         "word": "affable",
@@ -832,7 +832,7 @@
     {
         "word": "aggravation",
         "type": "n.",
-        "definition": "The fact of being made heavier or more heinous, as a crime , offense,          "
+        "definition": "The fact of being made heavier or more heinous, as a crime, offense, or an annoyance."
     },
     {
         "word": "aggregate",
@@ -912,27 +912,27 @@
     {
         "word": "albino",
         "type": "n.",
-        "definition": "A person with milky white skin and hair, and eyes with bright red pupil and          "
+        "definition": "A person with milky white skin and hair, and eyes with bright red pupil and pink or blue iris."
     },
     {
         "word": "album",
         "type": "n.",
-        "definition": "A book whose leaves are so made to form paper frames for holding photographs or          "
+        "definition": "A book whose leaves are so made to form paper frames for holding photographs or stamps, or for collecting autographs."
     },
     {
         "word": "alchemy",
         "type": "n.",
-        "definition": "Chemistry of the middle ages, characterized by the pursuit of changing base          "
+        "definition": "Chemistry of the middle ages, characterized by the pursuit of changing base metals into gold."
     },
     {
         "word": "alcohol",
         "type": "n.",
-        "definition": "A volatile, inflammable, colorless liquid of a penetrating odor and burning          "
+        "definition": "A volatile, inflammable, colorless liquid of a penetrating odor and burning taste."
     },
     {
         "word": "alcoholism",
         "type": "n.",
-        "definition": "A condition resulting from the inordinate or persistent use of alcoholic          "
+        "definition": "A condition resulting from the inordinate or persistent use of alcoholic beverages."
     },
     {
         "word": "alcove",
@@ -947,7 +947,7 @@
     {
         "word": "alderman",
         "type": "n.",
-        "definition": "A member of a municipal legislative body, who usually exercises also certain          "
+        "definition": "A member of a municipal legislative body, who usually exercises also certain judicial functions."
     },
     {
         "word": "aldermanship",
@@ -1002,7 +1002,7 @@
     {
         "word": "allegory",
         "type": "n.",
-        "definition": "The setting forth of a subject under the guise of another subject of aptly          "
+        "definition": "A story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one."
     },
     {
         "word": "alleviate",
@@ -1037,7 +1037,7 @@
     {
         "word": "allusion",
         "type": "n.",
-        "definition": "An indirect and incidental reference to something without definite mention of          "
+        "definition": "An indirect and incidental reference to something without definite mention of it, or by way of suggestion."
     },
     {
         "word": "alluvion",
@@ -1052,7 +1052,7 @@
     {
         "word": "almanac",
         "type": "n.",
-        "definition": "A series of tables giving the days of the week together with certain          "
+        "definition": "A series of tables giving the days of the week together with certain astronomical and meteorological data."
     },
     {
         "word": "aloof",
@@ -1062,7 +1062,7 @@
     {
         "word": "altar",
         "type": "n.",
-        "definition": "Any raised place or structure on which sacrifices may be offered or incense          "
+        "definition": "Any raised place or structure on which sacrifices may be offered or incense burned."
     },
     {
         "word": "alter",
@@ -1082,12 +1082,12 @@
     {
         "word": "alternate",
         "type": "n.",
-        "definition": "One chosen to act in place of another, in case of the absence or incapacity          "
+        "definition": "One chosen to act in place of another, in case of the absence or incapacity."
     },
     {
         "word": "alternative",
         "type": "n.",
-        "definition": "Something that may or must exist, be taken or chosen, or done instead of          "
+        "definition": "Something that may or must exist, be taken or chosen, or done instead of another."
     },
     {
         "word": "altitude",
@@ -1162,7 +1162,7 @@
     {
         "word": "ambush",
         "type": "n.",
-        "definition": "The act or state of lying concealed for the purpose of surprising or attacking          "
+        "definition": "The act or state of lying concealed for the purpose of surprising or attacking an enemy."
     },
     {
         "word": "ameliorate",
@@ -1177,7 +1177,7 @@
     {
         "word": "Americanism",
         "type": "n.",
-        "definition": "A peculiar sense in which an English word or phrase is used in the United          "
+        "definition": "A peculiar sense in which an English word or phrase is used in the United States."
     },
     {
         "word": "amicable",
@@ -1222,7 +1222,7 @@
     {
         "word": "amphitheater",
         "type": "n.",
-        "definition": "An edifice of elliptical shape, constructed about a central open space or          "
+        "definition": "An edifice of elliptical shape, constructed about a central open space or arena."
     },
     {
         "word": "amplitude",
@@ -1252,17 +1252,17 @@
     {
         "word": "anagram",
         "type": "n.",
-        "definition": "The letters of a word or phrase so transposed as to make a different word or          "
+        "definition": "The letters of a word or phrase so transposed as to make a different word or phrase."
     },
     {
         "word": "analogous",
         "type": "adj.",
-        "definition": "Corresponding (to some other) in certain respects, as in form, proportion,          "
+        "definition": "Corresponding (to some other) in certain respects, as in form, proportion, or use."
     },
     {
         "word": "analogy",
         "type": "n.",
-        "definition": "Reasoning in which from certain and known relations or resemblance others are          "
+        "definition": "Reasoning in which from certain and known relations or resemblances others are inferred."
     },
     {
         "word": "analyst",
@@ -1276,7 +1276,7 @@
     },
     {
         "word": "anarchy",
-        "type": "n.",
+        "type": "A.",
         "definition": "Absence or utter disregard of government."
     },
     {
@@ -1337,7 +1337,7 @@
     {
         "word": "Anglo-Saxon",
         "type": "n.",
-        "definition": "The entire English race wherever found, as in Europe, the United States, or          "
+        "definition": "The entire English race wherever found, as in Europe, the United States, or the colonies."
     },
     {
         "word": "angular",
@@ -1417,7 +1417,7 @@
     {
         "word": "anode",
         "type": "n.",
-        "definition": "The point where or path by which a voltaic current enters an electrolyte or the          "
+        "definition": "The point where or path by which a voltaic current enters an electrolyte or other object."
     },
     {
         "word": "anonymous",
@@ -1427,7 +1427,7 @@
     {
         "word": "antagonism",
         "type": "n.",
-        "definition": "Mutual opposition or resistance of counteracting forces, principles, or          "
+        "definition": "Mutual opposition or resistance of counteracting forces, principles, or persons."
     },
     {
         "word": "Antarctic",
@@ -1447,7 +1447,7 @@
     {
         "word": "antecedent",
         "type": "n.",
-        "definition": "One who or that which precedes or goes before, as in time, place, rank,          "
+        "definition": "One who or that which precedes or goes before, as in time, place, rank, or order."
     },
     {
         "word": "antechamber",
@@ -1462,7 +1462,7 @@
     {
         "word": "antediluvian",
         "type": "adj.",
-        "definition": "Of or pertaining to the times, things, events before the great flood in          "
+        "definition": "Of or pertaining to the times, things, events before the great flood in the days of Noah."
     },
     {
         "word": "antemeridian",
@@ -1522,17 +1522,17 @@
     {
         "word": "anticlimax",
         "type": "n.",
-        "definition": "A gradual or sudden decrease in the importance or impressiveness of what is          "
+        "definition": "A gradual or sudden decrease in the importance or impressiveness of what is said."
     },
     {
         "word": "anticyclone",
         "type": "n.",
-        "definition": "An atmospheric condition of high central pressure, with currents flowing          "
+        "definition": "An atmospheric condition of high central pressure, with currents flowing outward."
     },
     {
         "word": "antidote",
         "type": "n.",
-        "definition": "Anything that will counteract or remove the effects of poison, disease, or the          "
+        "definition": "Anything that will counteract or remove the effects of poison, disease, or any evil."
     },
     {
         "word": "antilogy",
@@ -1562,7 +1562,7 @@
     {
         "word": "antiquary",
         "type": "n.",
-        "definition": "One who collects and examines old things, as coins, books, medals, weapons,          "
+        "definition": "One who collects and examines old things, as coins, books, medals, weapons, etc."
     },
     {
         "word": "antiquate",
@@ -1577,7 +1577,7 @@
     {
         "word": "antiseptic",
         "type": "n.",
-        "definition": "Anything that destroys or restrains the growth of putrefactive          "
+        "definition": "Anything that destroys or restrains the growth of putrefactive microorganisms."
     },
     {
         "word": "antislavery",
@@ -1592,7 +1592,7 @@
     {
         "word": "antistrophe",
         "type": "n.",
-        "definition": "The inversion of terms in successive classes, as in \"the home of joy          "
+        "definition": "The repetition of a word or phrase at the end of successive clauses. Also, the part of a Greek chorus's ode answering a previous strophe."
     },
     {
         "word": "antitoxin",
@@ -1707,7 +1707,7 @@
     {
         "word": "appertain",
         "type": "v.",
-        "definition": "To belong, as by right, fitness, association, classification, possession, or          "
+        "definition": "To belong, as by right, fitness, association, classification, possession, or natural relation."
     },
     {
         "word": "apposite",
@@ -1721,7 +1721,7 @@
     },
     {
         "word": "appraise",
-        "type": "v.",
+        "type": "V.",
         "definition": "To estimate the money value of."
     },
     {
@@ -1762,7 +1762,7 @@
     {
         "word": "arbiter",
         "type": "n.",
-        "definition": "One chosen or appointed, by mutual consent of parties in dispute, to decide          "
+        "definition": "One chosen or appointed, by mutual consent of parties in dispute, to decide the controversy."
     },
     {
         "word": "arbitrary",
@@ -1802,7 +1802,7 @@
     {
         "word": "arcade",
         "type": "n.",
-        "definition": "A vaulted passageway or street; a roofed passageway having shops, etc., opening          "
+        "definition": "A vaulted passageway or street; a roofed passageway having shops, etc., opening from it."
     },
     {
         "word": "archaic",
@@ -1822,7 +1822,7 @@
     {
         "word": "archbishop",
         "type": "n.",
-        "definition": "The chief of the bishops of an ecclesiastical province in the Greek, Roman,          "
+        "definition": "The chief of the bishops of an ecclesiastical province in the Greek, Roman, and Anglican churches."
     },
     {
         "word": "archdeacon",
@@ -1832,7 +1832,7 @@
     {
         "word": "archaeology",
         "type": "n.",
-        "definition": "The branch of anthropology concerned with the systematic investigation of          "
+        "definition": "The branch of anthropology concerned with the systematic investigation of the past through excavation and analysis of material remains."
     },
     {
         "word": "archetype",
@@ -1842,7 +1842,7 @@
     {
         "word": "archipelago",
         "type": "n.",
-        "definition": "Any large body of water studded with islands, or the islands collectively          "
+        "definition": "Any large body of water studded with islands, or the islands collectively themselves."
     },
     {
         "word": "ardent",
@@ -1892,7 +1892,7 @@
     {
         "word": "arraign",
         "type": "v.",
-        "definition": "To call into court, as a person indicted for crime, and demand whether he          "
+        "definition": "To call into court, as a person indicted for crime, and demand whether he pleads guilty or not guilty."
     },
     {
         "word": "arrange",
@@ -1927,7 +1927,7 @@
     {
         "word": "arrogate",
         "type": "v.",
-        "definition": "To take, demand, or claim, especially presumptuously or without reasons or          "
+        "definition": "To take, demand, or claim, especially presumptuously or without reasons or right."
     },
     {
         "word": "Artesian well",
@@ -1942,7 +1942,7 @@
     {
         "word": "Arthurian",
         "type": "adj.",
-        "definition": "Pertaining to King Arthur, the real or legendary hero of British poetic          "
+        "definition": "Pertaining to King Arthur, the real or legendary hero of British poetic tales."
     },
     {
         "word": "artifice",
@@ -2012,7 +2012,7 @@
     {
         "word": "aspire",
         "type": "v.",
-        "definition": "To have an earnest desire, wish, or longing, as for something high and good, not          "
+        "definition": "To have an earnest desire, wish, or longing, as for something high and good, not yet attained."
     },
     {
         "word": "assailant",
@@ -2027,7 +2027,7 @@
     {
         "word": "assassinate",
         "type": "v.",
-        "definition": "To kill, as by surprise or secret assault, especially the killing of some          "
+        "definition": "To kill, as by surprise or secret assault, especially the killing of some prominent person."
     },
     {
         "word": "assassination",
@@ -2067,7 +2067,7 @@
     {
         "word": "assignee",
         "type": "n.",
-        "definition": "One who is appointed to act for another in the management of certain property          "
+        "definition": "One who is appointed to act for another in the management of certain property or affairs."
     },
     {
         "word": "assimilate",
@@ -2092,7 +2092,7 @@
     {
         "word": "assuage",
         "type": "v.",
-        "definition": "To cause to be less harsh, violent, or severe, as excitement, appetite, pain,          "
+        "definition": "To cause to be less harsh, violent, or severe, as excitement, appetite, pain, or grief."
     },
     {
         "word": "astringent",
@@ -2122,7 +2122,7 @@
     {
         "word": "atomizer",
         "type": "n.",
-        "definition": "An apparatus for reducing a liquid to a fine spray, as for disinfection,          "
+        "definition": "An apparatus for reducing a liquid to a fine spray, as for disinfection, medical application, or perfume."
     },
     {
         "word": "atone",
@@ -2197,7 +2197,7 @@
     {
         "word": "Augustinian",
         "type": "adj.",
-        "definition": "Pertaining to St. Augustine, his doctrines, or the religious orders          "
+        "definition": "Pertaining to St. Augustine, his doctrines, or the religious orders bearing his name."
     },
     {
         "word": "aura",
@@ -2226,7 +2226,7 @@
     },
     {
         "word": "aurora",
-        "type": "n.",
+        "type": "",
         "definition": "A luminous phenomenon in the upper regions of the atmosphere."
     },
     {
@@ -2252,7 +2252,7 @@
     {
         "word": "authenticity",
         "type": "n.",
-        "definition": "The state or quality of being genuine, or of the origin and authorship          "
+        "definition": "The state or quality of being genuine, or of the origin and authorship claimed."
     },
     {
         "word": "autobiography",
@@ -2267,7 +2267,7 @@
     {
         "word": "autocrat",
         "type": "n.",
-        "definition": "Any one who claims or wields unrestricted or undisputed authority or          "
+        "definition": "Any one who claims or wields unrestricted or undisputed authority or power."
     },
     {
         "word": "automaton",
@@ -2297,12 +2297,12 @@
     {
         "word": "auxiliary",
         "type": "n.",
-        "definition": "One who or that which aids or helps, especially when regarded as subsidiary          "
+        "definition": "One who or that which aids or helps, especially when regarded as subsidiary to a main body."
     },
     {
         "word": "avalanche",
         "type": "n.",
-        "definition": "The fall or sliding of a mass of snow or ice down a mountain-slope, often          "
+        "definition": "The fall or sliding of a mass of snow or ice down a mountain-slope, often accumulating rock and debris."
     },
     {
         "word": "avarice",
@@ -2437,7 +2437,7 @@
     {
         "word": "barograph",
         "type": "n.",
-        "definition": "An instrument that registers graphically and continuously the atmospheric          "
+        "definition": "An instrument that registers graphically and continuously the atmospheric pressure."
     },
     {
         "word": "barometer",
@@ -2472,12 +2472,12 @@
     {
         "word": "baton",
         "type": "n.",
-        "definition": "An official staff borne either as a weapon or as an emblem of authority or          "
+        "definition": "An official staff borne either as a weapon or as an emblem of authority or distinction."
     },
     {
         "word": "battalion",
         "type": "n.",
-        "definition": "A body of infantry composed of two or more companies, forming a part of a          "
+        "definition": "A body of infantry composed of two or more companies, forming a part of a regiment."
     },
     {
         "word": "batten",
@@ -2487,7 +2487,7 @@
     {
         "word": "batter",
         "type": "n.",
-        "definition": "A thick liquid mixture of two or more materials beaten together, to be used in          "
+        "definition": "A thick liquid mixture of two or more materials beaten together, to be used in cooking."
     },
     {
         "word": "bauble",
@@ -2587,7 +2587,7 @@
     {
         "word": "belle",
         "type": "n.",
-        "definition": "A woman who is a center of attraction because of her beauty, accomplishments,          "
+        "definition": "A woman who is a center of attraction because of her beauty, accomplishments, or charm."
     },
     {
         "word": "bellicose",
@@ -2617,7 +2617,7 @@
     {
         "word": "benefice",
         "type": "n.",
-        "definition": "A church office endowed with funds or property for the maintenance of divine          "
+        "definition": "A church office endowed with funds or property for the maintenance of divine service."
     },
     {
         "word": "beneficent",
@@ -2632,7 +2632,7 @@
     {
         "word": "beneficiary",
         "type": "n.",
-        "definition": "One who is lawfully entitled to the profits and proceeds of an estate or          "
+        "definition": "One who is lawfully entitled to the profits and proceeds of an estate or trust."
     },
     {
         "word": "benefit",
@@ -2757,7 +2757,7 @@
     {
         "word": "bibliography",
         "type": "n.",
-        "definition": "A list of the words of an author, or the literature bearing on a          "
+        "definition": "A list of the words of an author, or the literature bearing on a subject."
     },
     {
         "word": "bibliophile",
@@ -2777,12 +2777,12 @@
     {
         "word": "biennial",
         "type": "n.",
-        "definition": "A plant that produces leaves and roots the first year and flowers and fruit          "
+        "definition": "A plant that produces leaves and roots the first year and flowers and fruit the second year, and then dies."
     },
     {
         "word": "bier",
         "type": "n.",
-        "definition": "A horizontal framework with two handles at each end for carrying a corpse to the          "
+        "definition": "A horizontal framework with two handles at each end for carrying a corpse to the grave."
     },
     {
         "word": "bigamist",
@@ -2797,7 +2797,7 @@
     {
         "word": "bight",
         "type": "n.",
-        "definition": "A slightly receding bay between headlands, formed by a long curve of a          "
+        "definition": "A slightly receding bay between headlands, formed by a long curve of a coastline."
     },
     {
         "word": "bilateral",
@@ -2892,7 +2892,7 @@
     {
         "word": "boatswain",
         "type": "n.",
-        "definition": "A subordinate officer of a vessel, who has general charge of the rigging,          "
+        "definition": "A subordinate officer of a vessel, who has general charge of the rigging, anchors, cables, and sails."
     },
     {
         "word": "bodice",
@@ -2917,7 +2917,7 @@
     {
         "word": "bolero",
         "type": "n.",
-        "definition": "A Spanish dance, illustrative of the passion of love, accompanied by caste nets          "
+        "definition": "A Spanish dance, illustrative of the passion of love, accompanied by castanets and guitar."
     },
     {
         "word": "boll",
@@ -2967,7 +2967,7 @@
     {
         "word": "bosom",
         "type": "n.",
-        "definition": "The breast or the upper front of the thorax of a human being, especially of a          "
+        "definition": "The breast or the upper front of the thorax of a human being, especially of a woman."
     },
     {
         "word": "botanical",
@@ -2992,7 +2992,7 @@
     {
         "word": "Bowdlerize",
         "type": "v.",
-        "definition": "To expurgate in editing (a literary composition) by omitting words or          "
+        "definition": "To expurgate in editing (a literary composition) by omitting words or passages considered offensive."
     },
     {
         "word": "bowler",
@@ -3087,7 +3087,7 @@
     {
         "word": "brigadier",
         "type": "n.",
-        "definition": "General officer who commands a brigade, ranking between a colonel and a          "
+        "definition": "General officer who commands a brigade, ranking between a colonel and a major general."
     },
     {
         "word": "brigand",
@@ -3177,7 +3177,7 @@
     {
         "word": "browbeat",
         "type": "v.",
-        "definition": "To overwhelm, or attempt to do so, by stern, haughty, or rude address or          "
+        "definition": "To overwhelm, or attempt to do so, by stern, haughty, or rude address or manner."
     },
     {
         "word": "brusque",
@@ -3217,7 +3217,7 @@
     {
         "word": "bumper",
         "type": "n.",
-        "definition": "A cup or glass filled to the brim, especially one to be drunk as a toast or          "
+        "definition": "A cup or glass filled to the brim, especially one to be drunk as a toast or in celebration."
     },
     {
         "word": "bumptious",
@@ -3247,12 +3247,12 @@
     {
         "word": "bureaucracy",
         "type": "n.",
-        "definition": "Government by departments of men transacting particular branches of public          "
+        "definition": "Government by departments of men transacting particular branches of public business."
     },
     {
         "word": "burgess",
         "type": "n.",
-        "definition": "In colonial times, a member of the lower house of the legislature of Maryland          "
+        "definition": "In colonial times, a member of the lower house of the legislature of Maryland and Virginia."
     },
     {
         "word": "burgher",
@@ -3297,7 +3297,7 @@
     {
         "word": "cabal",
         "type": "n.",
-        "definition": "A number of persons secretly united for effecting by intrigue some private          "
+        "definition": "A number of persons secretly united for effecting by intrigue some private purpose."
     },
     {
         "word": "cabalism",
@@ -3307,7 +3307,7 @@
     {
         "word": "cabinet",
         "type": "n.",
-        "definition": "The body of men constituting the official advisors of the executive head of a          "
+        "definition": "The body of men constituting the official advisors of the executive head of a government."
     },
     {
         "word": "cacophony",
@@ -3322,12 +3322,12 @@
     {
         "word": "cadence",
         "type": "n.",
-        "definition": "Rhythmical or measured flow or movement, as in poetry or the time and pace of          "
+        "definition": "Rhythmical or measured flow or movement, as in poetry or the time and pace of marching or music."
     },
     {
         "word": "cadenza",
         "type": "n.",
-        "definition": "An embellishment or flourish, prepared or improvised, for a solo voice or          "
+        "definition": "An embellishment or flourish, prepared or improvised, for a solo voice or instrument."
     },
     {
         "word": "caitiff",
@@ -3352,7 +3352,7 @@
     {
         "word": "calculus",
         "type": "n.",
-        "definition": "A concretion formed in various parts of the body resembling a pebble in          "
+        "definition": "A concretion formed in various parts of the body resembling a pebble in hardness."
     },
     {
         "word": "callosity",
@@ -3367,7 +3367,7 @@
     {
         "word": "calorie",
         "type": "n.",
-        "definition": "Amount of heat needed to raise the temperature of 1 kilogram of water 1 degree          "
+        "definition": "Amount of heat needed to raise the temperature of 1 kilogram of water 1 degree Celsius."
     },
     {
         "word": "calumny",
@@ -3407,7 +3407,7 @@
     {
         "word": "Canaanite",
         "type": "n.",
-        "definition": "A member of one of the three tribes that dwelt in the land of Canaan, or          "
+        "definition": "A member of one of the three tribes that dwelt in the land of Canaan, or an inhabitant of that land."
     },
     {
         "word": "canary",
@@ -3507,12 +3507,12 @@
     {
         "word": "caret",
         "type": "n.",
-        "definition": "A sign (^) placed below a line, indicating where omitted words, etc., should be          "
+        "definition": "A sign (^) placed below a line, indicating where omitted words, etc., should be inserted."
     },
     {
         "word": "caricature",
         "type": "n.",
-        "definition": "a picture or description in which natural characteristics are exaggerated or          "
+        "definition": "a picture or description in which natural characteristics are exaggerated or distorted for comic effect."
     },
     {
         "word": "carnage",
@@ -3602,7 +3602,7 @@
     {
         "word": "cat-o-nine-tails",
         "type": "n.",
-        "definition": "An instrument consisting of nine pieces of cord, formerly used for          "
+        "definition": "An instrument consisting of nine pieces of cord, formerly used for flogging."
     },
     {
         "word": "caucus",
@@ -3807,7 +3807,7 @@
     {
         "word": "chronology",
         "type": "n.",
-        "definition": "The science that treats of computation of time or of investigation and          "
+        "definition": "The science that treats of computation of time or of investigation and arrangement of events in order of time."
     },
     {
         "word": "chronometer",
@@ -3902,12 +3902,12 @@
     {
         "word": "classify",
         "type": "v.",
-        "definition": "To arrange in a class or classes on the basis of observed resemblance’s          "
+        "definition": "To arrange in a class or classes on the basis of observed resemblances or differences."
     },
     {
         "word": "clearance",
         "type": "n.",
-        "definition": "A certificate from the proper authorities that a vessel has complied with the          "
+        "definition": "A certificate from the proper authorities that a vessel has complied with the laws and is free to depart."
     },
     {
         "word": "clemency",
@@ -3937,7 +3937,7 @@
     {
         "word": "coagulate",
         "type": "v.",
-        "definition": "To change into a clot or a jelly, as by heat, by chemical action, or by a          "
+        "definition": "To change into a clot or a jelly, as by heat, by chemical action, or by a ferment."
     },
     {
         "word": "coagulant",
@@ -3947,7 +3947,7 @@
     {
         "word": "coalescence",
         "type": "n.",
-        "definition": "The act or process of coming together so as to form one body, combination,          "
+        "definition": "The act or process of coming together so as to form one body, combination, or union."
     },
     {
         "word": "coalition",
@@ -4027,7 +4027,7 @@
     {
         "word": "collaborate",
         "type": "v.",
-        "definition": "To labor or cooperate with another or others, especially in literary or          "
+        "definition": "To labor or cooperate with another or others, especially in literary or scientific work."
     },
     {
         "word": "collapse",
@@ -4047,7 +4047,7 @@
     {
         "word": "collective",
         "type": "adj.",
-        "definition": "Consisting of a number of persons or objects considered as gathered into a          "
+        "definition": "Consisting of a number of persons or objects considered as gathered into a whole or group."
     },
     {
         "word": "collector",
@@ -4132,7 +4132,7 @@
     {
         "word": "commissariat",
         "type": "n.",
-        "definition": "The department of an army charged with the provision of its food and water          "
+        "definition": "The department of an army charged with the provision of its food and water, equipment, and transport."
     },
     {
         "word": "commission",
@@ -4147,7 +4147,7 @@
     {
         "word": "committal",
         "type": "n.",
-        "definition": "The act, fact, or result of committing, or the state of being"
+        "definition": "The act, fact, or result of committing, or the state of being committed."
     },
     {
         "word": "commodity",
@@ -4177,7 +4177,7 @@
     {
         "word": "comparison",
         "type": "n.",
-        "definition": "Examination of two or more objects with reference to their likeness or          "
+        "definition": "Examination of two or more objects with reference to their likeness or differences."
     },
     {
         "word": "compensate",
@@ -4247,7 +4247,7 @@
     {
         "word": "complication",
         "type": "n.",
-        "definition": "An intermingling or combination of things or parts, especially in a          "
+        "definition": "An intermingling or combination of things or parts, especially in a difficult or complex way."
     },
     {
         "word": "complicity",
@@ -4352,7 +4352,7 @@
     {
         "word": "concession",
         "type": "n.",
-        "definition": "Anything granted or yielded, or admitted in response to a demand, petition,          "
+        "definition": "Anything granted or yielded, or admitted in response to a demand, petition, or claim."
     },
     {
         "word": "conciliate",
@@ -4437,7 +4437,7 @@
     {
         "word": "conduit",
         "type": "n.",
-        "definition": "A means for conducting something, particularly a tube, pipe, or passageway for          "
+        "definition": "A means for conducting something, particularly a tube, pipe, or passageway for fluid."
     },
     {
         "word": "confectionery",
@@ -4447,7 +4447,7 @@
     {
         "word": "confederacy",
         "type": "n.",
-        "definition": "A number of states or persons in compact or league with each other, as for          "
+        "definition": "A number of states or persons in compact or league with each other, as for mutual support or common action."
     },
     {
         "word": "confederate",
@@ -4497,7 +4497,7 @@
     {
         "word": "confiscate",
         "type": "v.",
-        "definition": "To appropriate (private property) as forfeited to the public use or          "
+        "definition": "To appropriate (private property) as forfeited to the public use or treasury."
     },
     {
         "word": "conflagration",
@@ -4602,7 +4602,7 @@
     {
         "word": "connoisseur",
         "type": "n.",
-        "definition": "A critical judge of art, especially one with thorough knowledge and sound          "
+        "definition": "A critical judge of art, especially one with thorough knowledge and sound judgment."
     },
     {
         "word": "connote",
@@ -4627,7 +4627,7 @@
     {
         "word": "conscience",
         "type": "n.",
-        "definition": "The faculty in man by which he distinguishes between right and wrong in          "
+        "definition": "The faculty in man by which he distinguishes between right and wrong in his own conduct and motives."
     },
     {
         "word": "conscientious",
@@ -4727,7 +4727,7 @@
     {
         "word": "conspirator",
         "type": "n.",
-        "definition": "One who agrees with others to cooperate in accomplishing some unlawful          "
+        "definition": "One who agrees with others to cooperate in accomplishing some unlawful purpose."
     },
     {
         "word": "conspire",
@@ -4767,7 +4767,7 @@
     {
         "word": "consul",
         "type": "n.",
-        "definition": "An officer appointed to reside in a foreign city, chiefly to represent his          "
+        "definition": "An officer appointed to reside in a foreign city, chiefly to represent his nation's commercial and political interests."
     },
     {
         "word": "consulate",
@@ -4782,7 +4782,7 @@
     {
         "word": "consumption",
         "type": "n.",
-        "definition": "Gradual destruction, as by burning, eating, etc., or by using up, wearing          "
+        "definition": "Gradual destruction, as by burning, eating, etc., or by using up, wearing out, or wasting."
     },
     {
         "word": "consumptive",
@@ -4877,7 +4877,7 @@
     {
         "word": "continuous",
         "type": "adj.",
-        "definition": "Connected, extended, or prolonged without separation or interruption of          "
+        "definition": "Connected, extended, or prolonged without separation or interruption of space, time, or sequence."
     },
     {
         "word": "contort",
@@ -4927,7 +4927,7 @@
     {
         "word": "contrivance",
         "type": "n.",
-        "definition": "The act planning, devising, inventing, or adapting something to or for a          "
+        "definition": "The act planning, devising, inventing, or adapting something to or for a particular purpose."
     },
     {
         "word": "contrive",
@@ -4972,7 +4972,7 @@
     {
         "word": "convalescence",
         "type": "n.",
-        "definition": "The state of progressive restoration to health and strength after the          "
+        "definition": "The state of progressive restoration to health and strength after the abatement of disease."
     },
     {
         "word": "convalescent",
@@ -5077,7 +5077,7 @@
     {
         "word": "corollary",
         "type": "n.",
-        "definition": "A proposition following so obviously from another that it requires little          "
+        "definition": "A proposition following so obviously from another that it requires little proof."
     },
     {
         "word": "coronation",
@@ -5087,7 +5087,7 @@
     {
         "word": "coronet",
         "type": "n.",
-        "definition": "Inferior crown denoting, according to its form, various degrees of noble rank          "
+        "definition": "Inferior crown denoting, according to its form, various degrees of noble rank."
     },
     {
         "word": "corporal",
@@ -5192,7 +5192,7 @@
     {
         "word": "cosmography",
         "type": "n.",
-        "definition": "The science that describes the universe, including astronomy, geography,          "
+        "definition": "The science that describes the universe, including astronomy, geography, and geology."
     },
     {
         "word": "cosmology",
@@ -5252,7 +5252,7 @@
     {
         "word": "counting-house",
         "type": "n.",
-        "definition": "A house or office used for transacting business, bookkeeping,          "
+        "definition": "A house or office used for transacting business, bookkeeping, and correspondence."
     },
     {
         "word": "countryman",
@@ -5302,7 +5302,7 @@
     {
         "word": "coxswain",
         "type": "n.",
-        "definition": "One who steers a rowboat, or one who has charge of a ship's boat and its crew          "
+        "definition": "One who steers a rowboat, or one who has charge of a ship's boat and its crew."
     },
     {
         "word": "crag",
@@ -5397,12 +5397,12 @@
     {
         "word": "crusade",
         "type": "n.",
-        "definition": "Any concerted movement, vigorously prosecuted, in behalf of an idea or          "
+        "definition": "Any concerted movement, vigorously prosecuted, in behalf of an idea or cause."
     },
     {
         "word": "crustacean",
         "type": "adj.",
-        "definition": "Pertaining to a division of arthropods, containing lobsters, crabs,          "
+        "definition": "Pertaining to a division of arthropods, containing lobsters, crabs, and similar animals."
     },
     {
         "word": "crustaceous",
@@ -5412,7 +5412,7 @@
     {
         "word": "cryptogram",
         "type": "n.",
-        "definition": "Anything written in characters that are secret or so arranged as to have          "
+        "definition": "Anything written in characters that are secret or so arranged as to have a hidden meaning."
     },
     {
         "word": "crystallize",
@@ -5447,7 +5447,7 @@
     {
         "word": "culvert",
         "type": "n.",
-        "definition": "Any artificial covered channel for the passage of water through a bank or under          "
+        "definition": "Any artificial covered channel for the passage of water through a bank or under a road or railway."
     },
     {
         "word": "cupidity",
@@ -5532,7 +5532,7 @@
     {
         "word": "Darwinism",
         "type": "n.",
-        "definition": "The doctrine that natural selection has been the prime cause of evolution of          "
+        "definition": "The doctrine that natural selection has been the prime cause of evolution of species."
     },
     {
         "word": "dastard",
@@ -5557,15 +5557,10 @@
     {
         "word": "dead-heat",
         "type": "n.",
-        "definition": "A race in which two or more competitors come out even, and there is no          "
+        "definition": "A race in which two or more competitors come out even, and there is no winner."
     },
     {
-        "word": "dearth",
-        "type": "n.",
-        "definition": "Scarcity, as of something customary, essential ,or desirable."
-    },
-    {
-        "word": "s-head",
+        "word": "death's-head",
         "type": "n.",
         "definition": "A human skull as a symbol of death."
     },
@@ -5686,7 +5681,7 @@
     },
     {
         "word": "decisive",
-        "type": "ad.",
+        "type": "adj.",
         "definition": "Conclusive."
     },
     {
@@ -5707,7 +5702,7 @@
     {
         "word": "declension",
         "type": "n.",
-        "definition": "The change of endings in nouns and adj. to express their different relations          "
+        "definition": "The change of endings in nouns and adjectives to express their different relations of case, number, and gender."
     },
     {
         "word": "decorate",
@@ -5732,12 +5727,12 @@
     {
         "word": "dedication",
         "type": "n.",
-        "definition": "The voluntary consecration or relinquishment of something to an end or          "
+        "definition": "The voluntary consecration or relinquishment of something to an end or purpose."
     },
     {
         "word": "deduce",
         "type": "v.",
-        "definition": "To derive or draw as a conclusion by reasoning from given premises or          "
+        "definition": "To derive or draw as a conclusion by reasoning from given premises or evidence."
     },
     {
         "word": "deface",
@@ -5752,7 +5747,7 @@
     {
         "word": "defamation",
         "type": "n.",
-        "definition": "Malicious and groundless injury done to the reputation or good name of          "
+        "definition": "Malicious and groundless injury done to the reputation or good name of another."
     },
     {
         "word": "defame",
@@ -5787,7 +5782,7 @@
     {
         "word": "deference",
         "type": "n.",
-        "definition": "Respectful submission or yielding, as to another's opinion, wishes, or          "
+        "definition": "Respectful submission or yielding, as to another's opinion, wishes, or judgment."
     },
     {
         "word": "defiant",
@@ -5922,7 +5917,7 @@
     {
         "word": "deliquesce",
         "type": "v.",
-        "definition": "To dissolve gradually and become liquid by absorption of moisture from the          "
+        "definition": "To dissolve gradually and become liquid by absorption of moisture from the air."
     },
     {
         "word": "delirious",
@@ -6012,7 +6007,7 @@
     {
         "word": "demurrage",
         "type": "n.",
-        "definition": "the detention of a vessel beyond the specified time of sailing."
+        "definition": "The detention of a vessel beyond the specified time of sailing."
     },
     {
         "word": "dendroid",
@@ -6037,12 +6032,12 @@
     {
         "word": "denomination",
         "type": "n.",
-        "definition": "A body of Christians united by a common faith and form of worship and          "
+        "definition": "A body of Christians united by a common faith and form of worship and organization."
     },
     {
         "word": "denominator",
         "type": "n.",
-        "definition": "Part of a fraction which expresses the number of equal parts into which the          "
+        "definition": "Part of a fraction which expresses the number of equal parts into which the unit or whole is divided."
     },
     {
         "word": "denote",
@@ -6072,7 +6067,7 @@
     {
         "word": "denunciation",
         "type": "n.",
-        "definition": "The act of declaring an action or person worthy of reprobation or          "
+        "definition": "The act of declaring an action or person worthy of reprobation or censure."
     },
     {
         "word": "deplete",
@@ -6112,7 +6107,7 @@
     {
         "word": "deposition",
         "type": "n.",
-        "definition": "Testimony legally taken on interrogatories and reduced to writing, for use          "
+        "definition": "Testimony legally taken on interrogatories and reduced to writing, for use in a trial."
     },
     {
         "word": "depositor",
@@ -6182,7 +6177,7 @@
     {
         "word": "derivation",
         "type": "n.",
-        "definition": "That process by which a word is traced from its original root or primitive          "
+        "definition": "That process by which a word is traced from its original root or primitive."
     },
     {
         "word": "derivative",
@@ -6232,7 +6227,7 @@
     {
         "word": "desiccant",
         "type": "n.",
-        "definition": "Any remedy which, when applied externally, dries up or absorbs moisture, as          "
+        "definition": "Any remedy which, when applied externally, dries up or absorbs moisture."
     },
     {
         "word": "designate",
@@ -6292,7 +6287,7 @@
     {
         "word": "despotism",
         "type": "n.",
-        "definition": "Any severe and strict rule in which the judgment of the governed has little          "
+        "definition": "Any severe and strict rule in which the judgment of the governed has little."
     },
     {
         "word": "destitute",
@@ -6382,7 +6377,7 @@
     {
         "word": "dexterity",
         "type": "n.",
-        "definition": "Readiness, precision, efficiency, and ease in any physical activity or in any          "
+        "definition": "Readiness, precision, efficiency, and ease in any physical activity or in any."
     },
     {
         "word": "diabolic",
@@ -6407,7 +6402,7 @@
     {
         "word": "dialect",
         "type": "n.",
-        "definition": "Forms of speech collectively that are peculiar to the people of a particular          "
+        "definition": "Forms of speech collectively that are peculiar to the people of a particular district or region."
     },
     {
         "word": "dialectician",
@@ -6452,7 +6447,7 @@
     {
         "word": "differentia",
         "type": "n.",
-        "definition": "Any essential characteristic of a species by reason of which it differs          "
+        "definition": "Any essential characteristic of a species by reason of which it differs from other species."
     },
     {
         "word": "differential",
@@ -6497,7 +6492,7 @@
     {
         "word": "digress",
         "type": "v.",
-        "definition": "To turn aside from the main subject and for a time dwell on some incidental          "
+        "definition": "To turn aside from the main subject and for a time dwell on some incidental."
     },
     {
         "word": "dilapidated",
@@ -6547,12 +6542,12 @@
     {
         "word": "diphthong",
         "type": "n.",
-        "definition": "The sound produced by combining two vowels in to a single syllable or running          "
+        "definition": "The sound produced by combining two vowels into a single syllable or running them together."
     },
     {
         "word": "diplomacy",
         "type": "n.",
-        "definition": "Tact, shrewdness, or skill in conducting any kind of negotiations or in          "
+        "definition": "Tact, shrewdness, or skill in conducting any kind of negotiations or in dealing with others."
     },
     {
         "word": "diplomat",
@@ -6642,7 +6637,7 @@
     {
         "word": "disciple",
         "type": "n.",
-        "definition": "One who believes the teaching of another, or who adopts and follows some          "
+        "definition": "One who believes the teaching of another, or who adopts and follows some."
     },
     {
         "word": "disciplinary",
@@ -6702,7 +6697,7 @@
     {
         "word": "discover",
         "type": "v.",
-        "definition": "To get first sight or knowledge of, as something previously unknown or          "
+        "definition": "To get first sight or knowledge of, as something previously unknown or unperceived."
     },
     {
         "word": "discredit",
@@ -6737,7 +6732,7 @@
     {
         "word": "disenfranchise",
         "type": "v.",
-        "definition": "To deprive of any right privilege or power"
+        "definition": "To deprive of the right to vote."
     },
     {
         "word": "disengage",
@@ -6907,7 +6902,7 @@
     {
         "word": "dissection",
         "type": "n.",
-        "definition": "The act or operation of cutting in pieces, specifically of a plant or an          "
+        "definition": "The act or operation of cutting in pieces, specifically of a plant or an animal."
     },
     {
         "word": "dissemble",
@@ -6997,12 +6992,12 @@
     {
         "word": "dissuade",
         "type": "v.",
-        "definition": "To change the purpose or alter the plans of by persuasion, counsel, or          "
+        "definition": "To change the purpose or alter the plans of by persuasion, counsel, or advice."
     },
     {
         "word": "dissuasion",
         "type": "n.",
-        "definition": "The act of changing the purpose of or altering the plans of through          "
+        "definition": "The act of changing the purpose of or altering the plans of through."
     },
     {
         "word": "disyllable",
@@ -7037,7 +7032,7 @@
     {
         "word": "distillation",
         "type": "n.",
-        "definition": "Separation of the more volatile parts of a substance from those less          "
+        "definition": "Separation of the more volatile parts of a substance from those less volatile."
     },
     {
         "word": "distiller",
@@ -7047,7 +7042,7 @@
     {
         "word": "distinction",
         "type": "n.",
-        "definition": "A note or designation of honor, officially recognizing superiority or          "
+        "definition": "A note or designation of honor, officially recognizing superiority or."
     },
     {
         "word": "distort",
@@ -7117,7 +7112,7 @@
     {
         "word": "divertible",
         "type": "adj.",
-        "definition": "Able to be turned from the accustomed course or a line of action already          "
+        "definition": "Able to be turned from the accustomed course or a line of action already established."
     },
     {
         "word": "divest",
@@ -7127,7 +7122,7 @@
     {
         "word": "divination",
         "type": "n.",
-        "definition": "The pretended forecast of future events or discovery of what is lost or          "
+        "definition": "The pretended forecast of future events or discovery of what is lost or hidden."
     },
     {
         "word": "divinity",
@@ -7302,7 +7297,7 @@
     {
         "word": "drainage",
         "type": "n.",
-        "definition": "The means of draining collectively, as a system of conduits, trenches, pipes,          "
+        "definition": "The means of draining collectively, as a system of conduits, trenches, pipes, or other channels."
     },
     {
         "word": "dramatist",
@@ -7322,7 +7317,7 @@
     {
         "word": "drought",
         "type": "n.",
-        "definition": "Dry weather, especially when so long continued as to cause vegetation to          "
+        "definition": "Dry weather, especially when so long continued as to cause vegetation to wither."
     },
     {
         "word": "drowsy",
@@ -7402,7 +7397,7 @@
     {
         "word": "dyne",
         "type": "n.",
-        "definition": "The force which, applied to a mass of one gram for 1 second, would give it a          "
+        "definition": "The force which, applied to a mass of one gram for 1 second, would give it a velocity of one centimeter per second."
     },
     {
         "word": "earnest",
@@ -7437,7 +7432,7 @@
     {
         "word": "eclipse",
         "type": "n.",
-        "definition": "The obstruction of a heavenly body by its entering into the shadow of another          "
+        "definition": "The obstruction of a heavenly body by its entering into the shadow of another body."
     },
     {
         "word": "economize",
@@ -7472,7 +7467,7 @@
     {
         "word": "editorial",
         "type": "n.",
-        "definition": "An article in a periodical written by the editor and published as an official          "
+        "definition": "An article in a periodical written by the editor and published as an official statement or opinion."
     },
     {
         "word": "educe",
@@ -7537,7 +7532,7 @@
     {
         "word": "efficiency",
         "type": "n.",
-        "definition": "The state of possessing adequate skill or knowledge for the performance of a          "
+        "definition": "The state of possessing adequate skill or knowledge for the performance of a duty or task."
     },
     {
         "word": "efficient",
@@ -7597,7 +7592,7 @@
     {
         "word": "egotist",
         "type": "n.",
-        "definition": "One given to self-mention or who is constantly telling of his own views and          "
+        "definition": "One given to self-mention or who is constantly telling of his own views and achievements."
     },
     {
         "word": "egregious",
@@ -7622,12 +7617,12 @@
     {
         "word": "elasticity",
         "type": "n.",
-        "definition": "That property of matter by which a body tends to return to a former shape          "
+        "definition": "That property of matter by which a body tends to return to a former shape after being compressed or stretched."
     },
     {
         "word": "electrolysis",
         "type": "n.",
-        "definition": "The process of decomposing a chemical compound by the passage of an          "
+        "definition": "The process of decomposing a chemical compound by the passage of an electric current."
     },
     {
         "word": "electrotype",
@@ -7667,12 +7662,12 @@
     {
         "word": "elocution",
         "type": "n.",
-        "definition": "The art of correct intonation, inflection, and gesture in public speaking or          "
+        "definition": "The art of correct intonation, inflection, and gesture in public speaking or reading."
     },
     {
         "word": "eloquent",
         "type": "adj.",
-        "definition": "Having the ability to express emotion or feeling in lofty and impassioned          "
+        "definition": "Having the ability to express emotion or feeling in lofty and impassioned discourse."
     },
     {
         "word": "elucidate",
@@ -7787,7 +7782,7 @@
     {
         "word": "emigrate",
         "type": "v.",
-        "definition": "To go from one country, state, or region for the purpose of settling or          "
+        "definition": "To go from one country, state, or region for the purpose of settling or residing elsewhere."
     },
     {
         "word": "eminence",
@@ -7807,17 +7802,17 @@
     {
         "word": "emphasis",
         "type": "n.",
-        "definition": "Any special impressiveness added to an utterance or act, or stress laid upon          "
+        "definition": "Any special impressiveness added to an utterance or act, or stress laid upon a word or phrase."
     },
     {
         "word": "emphasize",
         "type": "v.",
-        "definition": "To articulate or enunciate with special impressiveness upon a word, or a          "
+        "definition": "To articulate or enunciate with special impressiveness upon a word, or a part of a word."
     },
     {
         "word": "emphatic",
         "type": "adj.",
-        "definition": "Spoken with any special impressiveness laid upon an act, word, or set of          "
+        "definition": "Spoken with any special impressiveness laid upon an act, word, or set of words."
     },
     {
         "word": "employee",
@@ -7927,7 +7922,7 @@
     {
         "word": "endurance",
         "type": "n.",
-        "definition": "The ability to suffer pain, distress, hardship, or stress of any kind without          "
+        "definition": "The ability to suffer pain, distress, hardship, or stress of any kind without yielding."
     },
     {
         "word": "energetic",
@@ -8107,7 +8102,7 @@
     {
         "word": "epic",
         "type": "n.",
-        "definition": "A poem celebrating in formal verse the mythical achievements of great personages,          "
+        "definition": "A poem celebrating in formal verse the mythical achievements of great personages, heroes, or a nation."
     },
     {
         "word": "epicure",
@@ -8122,12 +8117,12 @@
     {
         "word": "epicycle",
         "type": "n.",
-        "definition": "A circle that rolls upon the external or internal circumference of another          "
+        "definition": "A circle that rolls upon the external or internal circumference of another circle."
     },
     {
         "word": "epicycloid",
         "type": "n.",
-        "definition": "A curve traced by a point on the circumference of a circle which rolls upon          "
+        "definition": "A curve traced by a point on the circumference of a circle which rolls upon the circumference of another fixed circle."
     },
     {
         "word": "epidemic",
@@ -8167,7 +8162,7 @@
     {
         "word": "epithet",
         "type": "n.",
-        "definition": "Word used adjectivally to describe some quality or attribute of is objects, as          "
+        "definition": "Word used adjectivally to describe some quality or attribute of its objects, as in 'Richard the Lion-Hearted'."
     },
     {
         "word": "epitome",
@@ -8242,7 +8237,7 @@
     {
         "word": "errant",
         "type": "adj.",
-        "definition": "Roving or wandering, as in search of adventure or opportunity for gallant          "
+        "definition": "Roving or wandering, as in search of adventure or opportunity for gallant deeds."
     },
     {
         "word": "erratic",
@@ -8467,7 +8462,7 @@
     {
         "word": "excess",
         "type": "n.",
-        "definition": "That which passes the ordinary, proper, or required limit, measure, or          "
+        "definition": "That which passes the ordinary, proper, or required limit, measure, or degree."
     },
     {
         "word": "excitable",
@@ -8557,7 +8552,7 @@
     {
         "word": "exempt",
         "type": "adj.",
-        "definition": "Free, clear, or released, as from some liability, or restriction affecting          "
+        "definition": "Free, clear, or released, as from some liability, or restriction affecting others."
     },
     {
         "word": "exert",
@@ -8762,7 +8757,7 @@
     {
         "word": "exposure",
         "type": "n.",
-        "definition": "An open situation or position in relation to the sun, elements, or points of          "
+        "definition": "An open situation or position in relation to the sun, elements, or points of the compass."
     },
     {
         "word": "expressive",
@@ -8842,7 +8837,7 @@
     {
         "word": "extort",
         "type": "v.",
-        "definition": "To obtain by violence, threats, compulsion, or the subjection of another to some          "
+        "definition": "To obtain by violence, threats, compulsion, or the subjection of another to some harm."
     },
     {
         "word": "extortion",
@@ -8857,7 +8852,7 @@
     {
         "word": "extradition",
         "type": "n.",
-        "definition": "The surrender by a government of a person accused of crime to the justice          "
+        "definition": "The surrender by a government of a person accused of crime to the justice of another government."
     },
     {
         "word": "extrajudicial",
@@ -8892,7 +8887,7 @@
     {
         "word": "extremity",
         "type": "n.",
-        "definition": "The utmost point, side, or border, or that farthest removed from a mean          "
+        "definition": "The utmost point, side, or border, or that farthest removed from a mean point."
     },
     {
         "word": "extricate",
@@ -9032,7 +9027,7 @@
     {
         "word": "faun",
         "type": "n.",
-        "definition": "One of a class of deities of the woods and herds represented as half human, with          "
+        "definition": "One of a class of deities of the woods and herds represented as half human, with horns and goat's feet."
     },
     {
         "word": "fawn",
@@ -9152,7 +9147,7 @@
     {
         "word": "fez",
         "type": "n.",
-        "definition": "A brimless felt cap in the shape of a truncated cone, usually red with a black          "
+        "definition": "A brimless felt cap in the shape of a truncated cone, usually red with a black tassel."
     },
     {
         "word": "fiasco",
@@ -9286,7 +9281,7 @@
     },
     {
         "word": "flexible",
-        "type": "adj.",
+        "type": ".adj.",
         "definition": "Pliable."
     },
     {
@@ -9332,7 +9327,7 @@
     {
         "word": "fluctuation",
         "type": "n.",
-        "definition": "Frequent irregular change back and forth from one state or degree to          "
+        "definition": "Frequent irregular change back and forth from one state or degree to another."
     },
     {
         "word": "flue",
@@ -9407,7 +9402,7 @@
     {
         "word": "foppish",
         "type": "adj.",
-        "definition": "Characteristic of one who is unduly devoted to dress and the niceties of          "
+        "definition": "Characteristic of one who is unduly devoted to dress and the niceties of personal appearance."
     },
     {
         "word": "forbearance",
@@ -9462,7 +9457,7 @@
     {
         "word": "foreclose",
         "type": "v.",
-        "definition": "To bar by judicial proceedings the equitable right of a mortgagor to redeem          "
+        "definition": "To bar by judicial proceedings the equitable right of a mortgagor to redeem a mortgage."
     },
     {
         "word": "forefather",
@@ -9477,7 +9472,7 @@
     {
         "word": "foreground",
         "type": "n.",
-        "definition": "That part of a landscape or picture situated or represented as nearest the          "
+        "definition": "That part of a landscape or picture situated or represented as nearest the spectator."
     },
     {
         "word": "forehead",
@@ -9667,7 +9662,7 @@
     {
         "word": "freemason",
         "type": "n.",
-        "definition": "A member of an ancient secret fraternity originally confined to skilled          "
+        "definition": "A member of an ancient secret fraternity originally confined to skilled artisans."
     },
     {
         "word": "freethinker",
@@ -9682,7 +9677,7 @@
     {
         "word": "frequency",
         "type": "n.",
-        "definition": "The comparative number of any kind of occurrences within a given time or          "
+        "definition": "The comparative number of any kind of occurrences within a given time or space."
     },
     {
         "word": "fresco",
@@ -9767,7 +9762,7 @@
     {
         "word": "fulcrum",
         "type": "n.",
-        "definition": "The support on or against which a lever rests, or the point about which it          "
+        "definition": "The support on or against which a lever rests, or the point about which it pivots."
     },
     {
         "word": "fulminate",
@@ -9822,7 +9817,7 @@
     {
         "word": "furlough",
         "type": "n.",
-        "definition": "A temporary absence of a soldier or sailor by permission of the commanding          "
+        "definition": "A temporary absence of a soldier or sailor by permission of the commanding officer."
     },
     {
         "word": "furrier",
@@ -9972,7 +9967,7 @@
     {
         "word": "gendarme",
         "type": "n.",
-        "definition": "In continental Europe, particularly in France, a uniformed and armed police          "
+        "definition": "In continental Europe, particularly in France, a uniformed and armed police officer."
     },
     {
         "word": "genealogy",
@@ -10047,7 +10042,7 @@
     {
         "word": "geology",
         "type": "n.",
-        "definition": "The department of natural science that treats of the constitution and structure          "
+        "definition": "The department of natural science that treats of the constitution and structure of the earth."
     },
     {
         "word": "germane",
@@ -10292,7 +10287,7 @@
     {
         "word": "grievance",
         "type": "n.",
-        "definition": "That which oppresses, injures, or causes grief and at the same time a sense          "
+        "definition": "That which oppresses, injures, or causes grief and at the same time a sense of wrong."
     },
     {
         "word": "grievous",
@@ -10467,7 +10462,7 @@
     {
         "word": "harbinger",
         "type": "n.",
-        "definition": "One who or that which foreruns and announces the coming of any person or          "
+        "definition": "One who or that which foreruns and announces the coming of any person or thing."
     },
     {
         "word": "hard-hearted",
@@ -10542,7 +10537,7 @@
     {
         "word": "hemorrhoids",
         "type": "n.",
-        "definition": "pl. Tumors composed of enlarged and thickened blood-vessels, at the lower          "
+        "definition": "pl. Tumors composed of enlarged and thickened blood-vessels, at the lower end of the rectum."
     },
     {
         "word": "henchman",
@@ -10587,7 +10582,7 @@
     {
         "word": "heredity",
         "type": "n.",
-        "definition": "Transmission of physical or mental qualities, diseases, etc., from parent to          "
+        "definition": "Transmission of physical or mental qualities, diseases, etc., from parent to offspring."
     },
     {
         "word": "heresy",
@@ -10597,7 +10592,7 @@
     {
         "word": "heretic",
         "type": "n.",
-        "definition": "One who holds opinions contrary to the recognized standards or tenets of any          "
+        "definition": "One who holds opinions contrary to the recognized standards or tenets of any established system."
     },
     {
         "word": "heritage",
@@ -10662,7 +10657,7 @@
     {
         "word": "hiatus",
         "type": "n.",
-        "definition": "A break or vacancy where something necessary to supply the connection is          "
+        "definition": "A break or vacancy where something necessary to supply the connection is wanting."
     },
     {
         "word": "hibernal",
@@ -10777,7 +10772,7 @@
     {
         "word": "hospitality",
         "type": "n.",
-        "definition": "The practice of receiving and entertaining strangers and guests with          "
+        "definition": "The practice of receiving and entertaining strangers and guests with generous kindness."
     },
     {
         "word": "hostility",
@@ -10857,12 +10852,12 @@
     {
         "word": "hydrometer",
         "type": "n.",
-        "definition": "An instrument for determining the density of solids and liquids by          "
+        "definition": "An instrument for determining the density of solids and liquids by flotation."
     },
     {
         "word": "hydrostatics",
         "type": "n.",
-        "definition": "The branch of science that treats of the pressure and equilibrium of          "
+        "definition": "The branch of science that treats of the pressure and equilibrium of fluids at rest."
     },
     {
         "word": "hydrous",
@@ -10892,12 +10887,12 @@
     {
         "word": "hypnotism",
         "type": "n.",
-        "definition": "An artificially induced somnambulistic state in which the mind readily acts          "
+        "definition": "An artificially induced somnambulistic state in which the mind readily acts on suggestion."
     },
     {
         "word": "hypnotize",
         "type": "v.",
-        "definition": "To produce a somnambulistic state in which the mind readily acts on          "
+        "definition": "To produce a somnambulistic state in which the mind readily acts on suggestion."
     },
     {
         "word": "hypocrisy",
@@ -10922,7 +10917,7 @@
     {
         "word": "hypothesis",
         "type": "n.",
-        "definition": "A proposition taken for granted as a premise from which to reach a          "
+        "definition": "A proposition taken for granted as a premise from which to reach a conclusion."
     },
     {
         "word": "hysteria",
@@ -11177,7 +11172,7 @@
     {
         "word": "immortalize",
         "type": "v.",
-        "definition": "To cause to last or to be known or remembered throughout a great or          "
+        "definition": "To cause to last or to be known or remembered throughout a great or endless period of time."
     },
     {
         "word": "immovable",
@@ -11352,7 +11347,7 @@
     {
         "word": "implicate",
         "type": "v.",
-        "definition": "To show or prove to be involved in or concerned"
+        "definition": "To show or prove to be involved in or concerned in."
     },
     {
         "word": "implicit",
@@ -11667,7 +11662,7 @@
     {
         "word": "incoherence",
         "type": "n.",
-        "definition": "Want of connection, or agreement, as of parts or ideas in thought, speech,          "
+        "definition": "Want of connection, or agreement, as of parts or ideas in thought, speech, or action."
     },
     {
         "word": "incoherent",
@@ -11817,7 +11812,7 @@
     {
         "word": "indigestion",
         "type": "n.",
-        "definition": "Difficulty or failure in the alimentary canal in changing food into          "
+        "definition": "Difficulty or failure in the alimentary canal in changing food into assimilable matter."
     },
     {
         "word": "indignant",
@@ -11887,7 +11882,7 @@
     {
         "word": "indulgence",
         "type": "n.",
-        "definition": "The yielding to inclination, passion, desire, or propensity in oneself or          "
+        "definition": "The yielding to inclination, passion, desire, or propensity in oneself or others."
     },
     {
         "word": "indulgent",
@@ -11952,7 +11947,7 @@
     {
         "word": "inexhaustible",
         "type": "adj.",
-        "definition": "So large or furnishing so great a supply as not to be emptied, wasted,          "
+        "definition": "So large or furnishing so great a supply as not to be emptied, wasted, or spent."
     },
     {
         "word": "inexorable",
@@ -12007,7 +12002,7 @@
     {
         "word": "inference",
         "type": "n.",
-        "definition": "The derivation of a judgment from any given material of knowledge on the          "
+        "definition": "The derivation of a judgment from any given material of knowledge on the ground of other knowledge."
     },
     {
         "word": "infernal",
@@ -12017,7 +12012,7 @@
     {
         "word": "infest",
         "type": "v.",
-        "definition": "To be present in such numbers as to be a source of annoyance, trouble, or          "
+        "definition": "To be present in such numbers as to be a source of annoyance, trouble, or danger."
     },
     {
         "word": "infidel",
@@ -12062,7 +12057,7 @@
     {
         "word": "inflammation",
         "type": "n.",
-        "definition": "A morbid process in some part of the body characterized by heat, swelling,          "
+        "definition": "A morbid process in some part of the body characterized by heat, swelling, redness, and pain."
     },
     {
         "word": "inflexible",
@@ -12096,7 +12091,7 @@
     },
     {
         "word": "infringe",
-        "type": "v.",
+        "type": "V.",
         "definition": "To trespass upon."
     },
     {
@@ -12112,7 +12107,7 @@
     {
         "word": "ingenious",
         "type": "adj.",
-        "definition": "Evincing skill, originality, or cleverness, as in contrivance or          "
+        "definition": "Evincing skill, originality, or cleverness, as in contrivance or design."
     },
     {
         "word": "ingenuity",
@@ -12357,7 +12352,7 @@
     {
         "word": "insolence",
         "type": "n.",
-        "definition": "Pride or haughtiness exhibited in contemptuous and overbearing treatment of          "
+        "definition": "Pride or haughtiness exhibited in contemptuous and overbearing treatment of others."
     },
     {
         "word": "insolent",
@@ -12372,7 +12367,7 @@
     {
         "word": "inspector",
         "type": "n.",
-        "definition": "An official appointed to examine or oversee any matter of public interest or          "
+        "definition": "An official appointed to examine or oversee any matter of public interest or concern."
     },
     {
         "word": "instance",
@@ -12447,7 +12442,7 @@
     {
         "word": "insurgent",
         "type": "n.",
-        "definition": "One who takes part in forcible opposition to the constituted authorities of a          "
+        "definition": "One who takes part in forcible opposition to the constituted authorities of a country."
     },
     {
         "word": "insurrection",
@@ -12592,7 +12587,7 @@
     {
         "word": "interpreter",
         "type": "n.",
-        "definition": "A person who makes intelligible the speech of a foreigner by oral          "
+        "definition": "A person who makes intelligible the speech of a foreigner by oral translation."
     },
     {
         "word": "interrogate",
@@ -12642,7 +12637,7 @@
     {
         "word": "intestine",
         "type": "n.",
-        "definition": "That part of the digestive tube below or behind the stomach, extending to the          "
+        "definition": "That part of the digestive tube below or behind the stomach, extending to the anus."
     },
     {
         "word": "intimacy",
@@ -12707,7 +12702,7 @@
     {
         "word": "intrigue",
         "type": "n.",
-        "definition": "A plot or scheme, usually complicated and intended to accomplish something by          "
+        "definition": "A plot or scheme, usually complicated and intended to accomplish something by secret or underhand means."
     },
     {
         "word": "intrinsic",
@@ -13012,17 +13007,17 @@
     {
         "word": "irreverence",
         "type": "n.",
-        "definition": "The quality showing or expressing a deficiency of veneration, especially          "
+        "definition": "The quality showing or expressing a deficiency of veneration, especially for sacred things."
     },
     {
         "word": "irreverent",
         "type": "adj.",
-        "definition": "Showing or expressing a deficiency of veneration, especially for sacred          "
+        "definition": "Showing or expressing a deficiency of veneration, especially for sacred things."
     },
     {
         "word": "irreverential",
         "type": "adj.",
-        "definition": "Showing or expressing a deficiency of veneration, especially for sacred          "
+        "definition": "Showing or expressing a deficiency of veneration, especially for sacred things."
     },
     {
         "word": "irreversible",
@@ -13052,7 +13047,7 @@
     {
         "word": "irritant",
         "type": "n.",
-        "definition": "A mechanical, chemical, or pathological agent of inflammation, pain, or          "
+        "definition": "A mechanical, chemical, or pathological agent of inflammation, pain, or irritation."
     },
     {
         "word": "irritate",
@@ -13077,7 +13072,7 @@
     {
         "word": "isobar",
         "type": "n.",
-        "definition": "A line joining points at which the barometric pressure is the same at a          "
+        "definition": "A line joining points at which the barometric pressure is the same at a given time."
     },
     {
         "word": "isochronous",
@@ -13117,7 +13112,7 @@
     {
         "word": "jaundice",
         "type": "n.",
-        "definition": "A morbid condition, due to obstructed excretion of bile or characterized by          "
+        "definition": "A morbid condition, due to obstructed excretion of bile or characterized by yellowing of the skin and eyes."
     },
     {
         "word": "jeopardize",
@@ -13127,7 +13122,7 @@
     {
         "word": "Jingo",
         "type": "n.",
-        "definition": "One of a party in Great Britain in favor of spirited and demonstrative foreign          "
+        "definition": "One of a party in Great Britain in favor of spirited and demonstrative foreign policy."
     },
     {
         "word": "jocose",
@@ -13177,7 +13172,7 @@
     {
         "word": "judiciary",
         "type": "n.",
-        "definition": "That department of government which administers the law relating to civil and          "
+        "definition": "That department of government which administers the law relating to civil and criminal justice."
     },
     {
         "word": "judicious",
@@ -13267,7 +13262,7 @@
     {
         "word": "kerchief",
         "type": "n.",
-        "definition": "A square of linen, silk, or other material, used as a covering for the head or          "
+        "definition": "A square of linen, silk, or other material, used as a covering for the head or neck."
     },
     {
         "word": "kernel",
@@ -13337,7 +13332,7 @@
     {
         "word": "knight errant",
         "type": "n.",
-        "definition": "One of the wandering knights who in the middle ages went forth in search          "
+        "definition": "One of the wandering knights who in the middle ages went forth in search of adventure."
     },
     {
         "word": "knighthood",
@@ -13387,7 +13382,7 @@
     {
         "word": "ladle",
         "type": "n.",
-        "definition": "A cup-shaped vessel with a long handle, intended for dipping up and pouring          "
+        "definition": "A cup-shaped vessel with a long handle, intended for dipping up and pouring liquids."
     },
     {
         "word": "laggard",
@@ -13407,12 +13402,12 @@
     {
         "word": "landmark",
         "type": "n.",
-        "definition": "A familiar object in the landscape serving as a guide to an area otherwise          "
+        "definition": "A familiar object in the landscape serving as a guide to an area otherwise unfamiliar."
     },
     {
         "word": "landscape",
         "type": "n.",
-        "definition": "A rural view, especially one of picturesque effect, as seen from a distance          "
+        "definition": "A rural view, especially one of picturesque effect, as seen from a distance or specific viewpoint."
     },
     {
         "word": "languid",
@@ -13802,12 +13797,12 @@
     {
         "word": "linguistics",
         "type": "n.",
-        "definition": "The science of languages, or of the origin, history, and significance of          "
+        "definition": "The science of languages, or of the origin, history, and significance of language."
     },
     {
         "word": "liniment",
         "type": "n.",
-        "definition": "A liquid preparation for rubbing on the skin in cases of bruises,          "
+        "definition": "A liquid preparation for rubbing on the skin in cases of bruises, sprains, or pain."
     },
     {
         "word": "liquefacient",
@@ -14142,7 +14137,7 @@
     {
         "word": "macrocosm",
         "type": "n.",
-        "definition": "The whole of any sphere or department of nature or knowledge to which man is          "
+        "definition": "The whole of any sphere or department of nature or knowledge to which man is a part."
     },
     {
         "word": "madden",
@@ -14152,7 +14147,7 @@
     {
         "word": "Madonna",
         "type": "n.",
-        "definition": "A painted or sculptured representation of the Virgin, usually with the infant          "
+        "definition": "A painted or sculptured representation of the Virgin, usually with the infant Jesus."
     },
     {
         "word": "magician",
@@ -14182,7 +14177,7 @@
     {
         "word": "magnet",
         "type": "n.",
-        "definition": "A body possessing that peculiar form of polarity found in nature in the          "
+        "definition": "A body possessing that peculiar form of polarity found in nature in the lodestone."
     },
     {
         "word": "magnetize",
@@ -14192,7 +14187,7 @@
     {
         "word": "magnificence",
         "type": "n.",
-        "definition": "The exhibition of greatness of action, character, intellect, wealth, or          "
+        "definition": "The exhibition of greatness of action, character, intellect, wealth, or splendor."
     },
     {
         "word": "magnificent",
@@ -14317,7 +14312,7 @@
     {
         "word": "mane",
         "type": "n.",
-        "definition": "The long hair growing upon and about the neck of certain animals, as the horse and          "
+        "definition": "The long hair growing upon and about the neck of certain animals, as the horse and lion."
     },
     {
         "word": "man-eater",
@@ -14342,7 +14337,7 @@
     {
         "word": "manifesto",
         "type": "n.",
-        "definition": "A public declaration, making announcement, explanation or defense of          "
+        "definition": "A public declaration, making announcement, explanation or defense of intentions, motives, or aims."
     },
     {
         "word": "manlike",
@@ -14357,7 +14352,7 @@
     {
         "word": "mannerism",
         "type": "n.",
-        "definition": "Constant or excessive adherence to one manner, style, or peculiarity, as of          "
+        "definition": "Constant or excessive adherence to one manner, style, or peculiarity, as of speech or behavior."
     },
     {
         "word": "manor",
@@ -14367,7 +14362,7 @@
     {
         "word": "mantel",
         "type": "n.",
-        "definition": "The facing, sometimes richly ornamented, about a fireplace, including the usual          "
+        "definition": "The facing, sometimes richly ornamented, about a fireplace, including the usual shelf."
     },
     {
         "word": "mantle",
@@ -14427,12 +14422,12 @@
     {
         "word": "masonry",
         "type": "n.",
-        "definition": "The art or work of constructing, as buildings, walls, etc., with regularly          "
+        "definition": "The art or work of constructing, as buildings, walls, etc., with regularly arranged stones or bricks."
     },
     {
         "word": "masquerade",
         "type": "n.",
-        "definition": "A social party composed of persons masked and costumed so as to be          "
+        "definition": "A social party composed of persons masked and costumed so as to be disguised."
     },
     {
         "word": "massacre",
@@ -14542,7 +14537,7 @@
     {
         "word": "mechanics",
         "type": "n.",
-        "definition": "The branch of physics that treats the phenomena caused by the action of          "
+        "definition": "The branch of physics that treats the phenomena caused by the action of forces."
     },
     {
         "word": "medallion",
@@ -14587,7 +14582,7 @@
     {
         "word": "medley",
         "type": "n.",
-        "definition": "A composition of different songs or parts of songs arranged to run as a          "
+        "definition": "A composition of different songs or parts of songs arranged to run as a continuous whole."
     },
     {
         "word": "meliorate",
@@ -14607,7 +14602,7 @@
     {
         "word": "melodrama",
         "type": "n.",
-        "definition": "A drama with a romantic story or plot and sensational situation and          "
+        "definition": "A drama with a romantic story or plot and sensational situation and incidents."
     },
     {
         "word": "memento",
@@ -14687,7 +14682,7 @@
     {
         "word": "metal",
         "type": "n.",
-        "definition": "An element that forms a base by combining with oxygen, is usually hard, heavy,          "
+        "definition": "An element that forms a base by combining with oxygen, is usually hard, heavy, shiny, and malleable."
     },
     {
         "word": "metallurgy",
@@ -14702,7 +14697,7 @@
     {
         "word": "metaphor",
         "type": "n.",
-        "definition": "A figure of speech in which one object is likened to another, by speaking as          "
+        "definition": "A figure of speech in which one object is likened to another, by speaking of it as if it were the other."
     },
     {
         "word": "metaphysical",
@@ -14717,7 +14712,7 @@
     {
         "word": "metaphysics",
         "type": "n.",
-        "definition": "The principles of philosophy as applied to explain the methods of any          "
+        "definition": "The principles of philosophy as applied to explain the methods of any particular science."
     },
     {
         "word": "mete",
@@ -14727,7 +14722,7 @@
     {
         "word": "metempsychosis",
         "type": "n.",
-        "definition": "Transition of the soul of a human being at death into another body,          "
+        "definition": "Transition of the soul of a human being at death into another body, whether human or animal."
     },
     {
         "word": "meticulous",
@@ -14737,7 +14732,7 @@
     {
         "word": "metonymy",
         "type": "n.",
-        "definition": "A figure of speech that consists in the naming of a thing by one of its          "
+        "definition": "A figure of speech that consists in the naming of a thing by one of its attributes or adjuncts."
     },
     {
         "word": "metric",
@@ -14752,7 +14747,7 @@
     {
         "word": "metropolis",
         "type": "n.",
-        "definition": "A chief city, either the capital or the largest or most important city of a          "
+        "definition": "A chief city, either the capital or the largest or most important city of a country or region."
     },
     {
         "word": "metropolitan",
@@ -14787,7 +14782,7 @@
     {
         "word": "microscope",
         "type": "n.",
-        "definition": "An instrument for assisting the eye in the vision of minute objects or          "
+        "definition": "An instrument for assisting the eye in the vision of minute objects or their details."
     },
     {
         "word": "microscopic",
@@ -14852,7 +14847,7 @@
     {
         "word": "militia",
         "type": "n.",
-        "definition": "Those citizens, collectively, who are enrolled and drilled in temporary          "
+        "definition": "Those citizens, collectively, who are enrolled and drilled in temporary military service."
     },
     {
         "word": "Milky Way",
@@ -14897,7 +14892,7 @@
     {
         "word": "minority",
         "type": "n.",
-        "definition": "The smaller in number of two portions into which a number or a group is          "
+        "definition": "The smaller in number of two portions into which a number or a group is divided."
     },
     {
         "word": "minute",
@@ -15077,7 +15072,7 @@
     {
         "word": "mnemonics",
         "type": "n.",
-        "definition": "A system of principles and formulas designed to assist the recollection in          "
+        "definition": "The study and development of systems for improving and assisting the memory."
     },
     {
         "word": "moat",
@@ -15172,7 +15167,7 @@
     {
         "word": "monastery",
         "type": "n.",
-        "definition": "A dwelling-place occupied in common by persons under religious vows of          "
+        "definition": "A building or buildings occupied by a community of monks living under religious vows."
     },
     {
         "word": "monetary",
@@ -15207,7 +15202,7 @@
     {
         "word": "monogram",
         "type": "n.",
-        "definition": "A character consisting of two or more letters interwoven into one, usually          "
+        "definition": "A character consisting of two or more letters interwoven into one, usually one's initials."
     },
     {
         "word": "monograph",
@@ -15292,7 +15287,7 @@
     {
         "word": "moratorium",
         "type": "n.",
-        "definition": "An emergency legislation authorizing a government suspend some action          "
+        "definition": "An emergency legislation authorizing a government to suspend some action temporarily."
     },
     {
         "word": "morbid",
@@ -15332,7 +15327,7 @@
     {
         "word": "motto",
         "type": "n.",
-        "definition": "An expressive word or pithy sentence enunciating some guiding rule of life, or          "
+        "definition": "An expressive word or pithy sentence enunciating some guiding rule of life, or expressing a principle or goal."
     },
     {
         "word": "mountaineer",
@@ -15347,7 +15342,7 @@
     {
         "word": "mouthful",
         "type": "n.",
-        "definition": "As much as can be or is usually put into the or exercise."
+        "definition": "As much as can be or is usually put into the mouth at one time."
     },
     {
         "word": "muddle",
@@ -15387,7 +15382,7 @@
     {
         "word": "municipal",
         "type": "adj.",
-        "definition": "Of or pertaining to a town or city, or to its corporate or local          "
+        "definition": "Of or pertaining to a town or city, or to its corporate or local government."
     },
     {
         "word": "municipality",
@@ -15407,7 +15402,7 @@
     {
         "word": "muster",
         "type": "n.",
-        "definition": "An assemblage or review of troops for parade or inspection, or for numbering          "
+        "definition": "An assemblage or review of troops for parade or inspection, or for numbering the force."
     },
     {
         "word": "mutation",
@@ -15432,7 +15427,7 @@
     {
         "word": "mystic",
         "type": "n.",
-        "definition": "One who professes direct divine illumination, or relies upon meditation to          "
+        "definition": "One who professes direct divine illumination, or relies upon meditation to attain direct knowledge of God or spiritual truths."
     },
     {
         "word": "mystification",
@@ -15457,12 +15452,12 @@
     {
         "word": "naphtha",
         "type": "n.",
-        "definition": "A light, colorless, volatile, inflammable oil used as a solvent, as in          "
+        "definition": "A light, colorless, volatile, inflammable oil used as a solvent, as in paints or varnishes."
     },
     {
         "word": "Narcissus",
         "type": "n.",
-        "definition": "The son of the Athenian river-god Cephisus, fabled to have fallen in love          "
+        "definition": "The son of the Athenian river-god Cephisus, fabled to have fallen in love with his own reflection in a spring."
     },
     {
         "word": "narrate",
@@ -15472,7 +15467,7 @@
     {
         "word": "narration",
         "type": "n.",
-        "definition": "The act of recounting the particulars of an event in the order of time or          "
+        "definition": "The act of recounting the particulars of an event in the order of time or occurrence."
     },
     {
         "word": "narrative",
@@ -15512,7 +15507,7 @@
     {
         "word": "nausea",
         "type": "n.",
-        "definition": "An affection of the stomach producing dizziness and usually an impulse to vomit"
+        "definition": "An affection of the stomach producing dizziness and usually an impulse to vomit."
     },
     {
         "word": "nauseate",
@@ -15557,7 +15552,7 @@
     {
         "word": "necessary",
         "type": "adj.",
-        "definition": "Indispensably requisite or absolutely needed to accomplish a desired          "
+        "definition": "Indispensably requisite or absolutely needed to accomplish a desired end or result."
     },
     {
         "word": "necessitate",
@@ -15577,7 +15572,7 @@
     {
         "word": "necromancer",
         "type": "n.",
-        "definition": "One who practices the art of foretelling the future by means of          "
+        "definition": "One who practices the art of foretelling the future by means of communication with the dead."
     },
     {
         "word": "necropolis",
@@ -15647,12 +15642,12 @@
     {
         "word": "negligible",
         "type": "adj.",
-        "definition": "Transferable by assignment, endorsement, or delivery."
+        "definition": "So small or unimportant as to be not worth considering; insignificant."
     },
     {
         "word": "negotiable",
-        "type": "v.",
-        "definition": "To bargain with others for an agreement, as for a treaty or transfer of          "
+        "type": "adj.",
+        "definition": "Transferable by assignment, endorsement, or delivery."
     },
     {
         "word": "Nemesis",
@@ -15837,7 +15832,7 @@
     {
         "word": "non-combatant",
         "type": "n.",
-        "definition": "One attached to the army or navy, but having duties other than that of          "
+        "definition": "One attached to the army or navy, but having duties other than that of fighting."
     },
     {
         "word": "nondescript",
@@ -15977,7 +15972,7 @@
     {
         "word": "oakum",
         "type": "n.",
-        "definition": "Hemp-fiber obtained by untwisting and picking out loosely the yarns of old hemp          "
+        "definition": "Hemp-fiber obtained by untwisting and picking out loosely the yarns of old hemp rope."
     },
     {
         "word": "obdurate",
@@ -16042,7 +16037,7 @@
     {
         "word": "oblong",
         "type": "adj.",
-        "definition": "Longer than broad: applied most commonly to rectangular objects considerably          "
+        "definition": "Longer than broad: applied most commonly to rectangular objects considerably longer than broad."
     },
     {
         "word": "obnoxious",
@@ -16097,12 +16092,12 @@
     {
         "word": "obstetrics",
         "type": "n.",
-        "definition": "The branch of medical science concerned with the treatment and care of women          "
+        "definition": "The branch of medical science concerned with the treatment and care of women during pregnancy, childbirth, and the period after delivery."
     },
     {
         "word": "obstinacy",
         "type": "n.",
-        "definition": "Stubborn adherence to opinion, arising from conceit or the desire to have          "
+        "definition": "Stubborn adherence to opinion, arising from conceit or the desire to have one's own way."
     },
     {
         "word": "obstreperous",
@@ -16177,12 +16172,12 @@
     {
         "word": "octave",
         "type": "n.",
-        "definition": "A note at this interval above or below any other, considered in relation to that          "
+        "definition": "A note at this interval above or below any other, considered in relation to that other."
     },
     {
         "word": "octavo",
         "type": "n.",
-        "definition": "A book, or collection of paper in which the sheets are so folded as to make          "
+        "definition": "A book, or collection of paper in which the sheets are so folded as to make eight leaves."
     },
     {
         "word": "octogenarian",
@@ -16262,7 +16257,7 @@
     {
         "word": "ointment",
         "type": "n.",
-        "definition": "A fatty preparation with a butter-like consistency in which a medicinal          "
+        "definition": "A fatty preparation with a butter-like consistency in which a medicinal substance is mixed."
     },
     {
         "word": "olfactory",
@@ -16337,7 +16332,7 @@
     {
         "word": "opalescence",
         "type": "n.",
-        "definition": "The property of combined refraction and reflection of light, resulting in          "
+        "definition": "The property of combined refraction and reflection of light, resulting in a milky or pearly appearance."
     },
     {
         "word": "opaque",
@@ -16367,12 +16362,12 @@
     {
         "word": "opinion",
         "type": "n.",
-        "definition": "A conclusion or judgment held with confidence, but falling short of positive          "
+        "definition": "A conclusion or judgment held with confidence, but falling short of positive knowledge."
     },
     {
         "word": "opponent",
         "type": "n.",
-        "definition": "One who supports the opposite side in a debate, discussion, struggle, or          "
+        "definition": "One who supports the opposite side in a debate, discussion, struggle, or contest."
     },
     {
         "word": "opportune",
@@ -16412,12 +16407,12 @@
     {
         "word": "optics",
         "type": "n.",
-        "definition": "The science that treats of light and vision, and all that is connected with          "
+        "definition": "The science that treats of light and vision, and all that is connected with sight."
     },
     {
         "word": "optimism",
         "type": "n.",
-        "definition": "The view that everything in nature and the history of mankind is ordered for          "
+        "definition": "The view that everything in nature and the history of mankind is ordered for the best."
     },
     {
         "word": "option",
@@ -16462,7 +16457,7 @@
     {
         "word": "oratorio",
         "type": "n.",
-        "definition": "A composition for solo voices, chorus, and orchestra, generally taken from the          "
+        "definition": "A composition for solo voices, chorus, and orchestra, generally taken from the Scriptures."
     },
     {
         "word": "oratory",
@@ -16477,7 +16472,7 @@
     {
         "word": "ordinal",
         "type": "n.",
-        "definition": "That form of the numeral that shows the order of anything in a series, as          "
+        "definition": "That form of the numeral that shows the order of anything in a series, as first, second, third."
     },
     {
         "word": "ordination",
@@ -16587,7 +16582,7 @@
     {
         "word": "outbreak",
         "type": "n.",
-        "definition": "A sudden and violent breaking forth, as of something that has been pent up or          "
+        "definition": "A sudden and violent breaking forth, as of something that has been pent up or suppressed."
     },
     {
         "word": "outburst",
@@ -16637,7 +16632,7 @@
     {
         "word": "outpost",
         "type": "n.",
-        "definition": "A detachment of troops stationed at a distance from the main body to guard          "
+        "definition": "A detachment of troops stationed at a distance from the main body to guard against surprise."
     },
     {
         "word": "outrage",
@@ -16697,7 +16692,7 @@
     {
         "word": "overdose",
         "type": "n.",
-        "definition": "An excessive dose, usually so large a dose of a medicine that its effect is          "
+        "definition": "An excessive dose, usually so large a dose of a medicine that its effect is toxic or lethal."
     },
     {
         "word": "overeat",
@@ -16832,7 +16827,7 @@
     {
         "word": "palette",
         "type": "n.",
-        "definition": "A thin tablet, with a hole for the thumb, upon which artists lay their colors          "
+        "definition": "A thin tablet, with a hole for the thumb, upon which artists lay their colors for painting."
     },
     {
         "word": "palinode",
@@ -16932,7 +16927,7 @@
     {
         "word": "Pantheon",
         "type": "n.",
-        "definition": "A circular temple at Rome with a fine Corinthian portico and a great domed          "
+        "definition": "A circular temple at Rome with a fine Corinthian portico and a great domed roof."
     },
     {
         "word": "pantomime",
@@ -16972,7 +16967,7 @@
     {
         "word": "parallel",
         "type": "v.",
-        "definition": "To cause to correspond or lie in the same direction and equidistant in all          "
+        "definition": "To cause to correspond or lie in the same direction and equidistant in all parts."
     },
     {
         "word": "parallelism",
@@ -17017,7 +17012,7 @@
     {
         "word": "parentage",
         "type": "n.",
-        "definition": "The relation of parent to child, of the producer to the produced, or of cause          "
+        "definition": "The relation of parent to child, of the producer to the produced, or of cause to effect."
     },
     {
         "word": "Pariah",
@@ -17082,7 +17077,7 @@
     {
         "word": "parse",
         "type": "v.",
-        "definition": "To describe, as a sentence, by separating it into its elements and describing          "
+        "definition": "To describe, as a sentence, by separating it into its elements and describing their grammatical roles."
     },
     {
         "word": "parsimonious",
@@ -17257,7 +17252,7 @@
     {
         "word": "pedal",
         "type": "n.",
-        "definition": "A lever for the foot usually applied only to musical instruments, cycles, and          "
+        "definition": "A lever for the foot usually applied only to musical instruments, cycles, and other mechanisms."
     },
     {
         "word": "pedant",
@@ -17282,7 +17277,7 @@
     {
         "word": "pediatrics",
         "type": "n.",
-        "definition": "The department of medical science that relates to the treatment of diseases          "
+        "definition": "The department of medical science that relates to the treatment of diseases of children."
     },
     {
         "word": "pedigree",
@@ -17322,7 +17317,7 @@
     {
         "word": "penance",
         "type": "n.",
-        "definition": "Punishment to which one voluntarily submits or subjects himself as an          "
+        "definition": "Punishment to which one voluntarily submits or subjects himself as an expression of penitence."
     },
     {
         "word": "penchant",
@@ -17342,7 +17337,7 @@
     {
         "word": "pendulum",
         "type": "n.",
-        "definition": "A weight hung on a rod, serving by its oscillation to regulate the rate of a          "
+        "definition": "A weight hung on a rod, serving by its oscillation to regulate the rate of a clock."
     },
     {
         "word": "penetrable",
@@ -17382,7 +17377,7 @@
     {
         "word": "pension",
         "type": "n.",
-        "definition": "A periodical allowance to an individual on account of past service done by          "
+        "definition": "A periodical allowance to an individual on account of past service done by them."
     },
     {
         "word": "pentagram",
@@ -17417,7 +17412,7 @@
     {
         "word": "pentathlon",
         "type": "n.",
-        "definition": "The contest of five associated exercises in the great games and the same          "
+        "definition": "The contest of five associated exercises in the great games and the same."
     },
     {
         "word": "penultimate",
@@ -17442,7 +17437,7 @@
     {
         "word": "perceive",
         "type": "v.",
-        "definition": "To have knowledge of, or receive impressions concerning, through the medium of          "
+        "definition": "To have knowledge of, or receive impressions concerning, through the medium of the senses."
     },
     {
         "word": "perceptible",
@@ -17452,7 +17447,7 @@
     {
         "word": "perception",
         "type": "n.",
-        "definition": "Knowledge through the senses of the existence and properties of matter or          "
+        "definition": "Knowledge through the senses of the existence and properties of matter or the external world."
     },
     {
         "word": "percipience",
@@ -17552,7 +17547,7 @@
     {
         "word": "permanence",
         "type": "n.",
-        "definition": "A continuance in the same state, or without any change that destroys the          "
+        "definition": "A continuance in the same state, or without any change that destroys the form or nature of the thing."
     },
     {
         "word": "permanent",
@@ -17642,7 +17637,7 @@
     {
         "word": "personality",
         "type": "n.",
-        "definition": "The attributes, taken collectively, that make up the character and nature          "
+        "definition": "The attributes, taken collectively, that make up the character and nature of an individual."
     },
     {
         "word": "personnel",
@@ -17687,7 +17682,7 @@
     {
         "word": "persuadable",
         "type": "adj.",
-        "definition": "capable of influencing to action by entreaty, statement, or anything that          "
+        "definition": "capable of influencing to action by entreaty, statement, or anything that serves to persuade."
     },
     {
         "word": "pertinacious",
@@ -17797,7 +17792,7 @@
     {
         "word": "pharmacopoeia",
         "type": "n.",
-        "definition": "A book containing the formulas and methods of preparation of medicines          "
+        "definition": "A book containing the formulas and methods of preparation of medicines and drugs."
     },
     {
         "word": "pharmacy",
@@ -17867,7 +17862,7 @@
     {
         "word": "philosophy",
         "type": "n.",
-        "definition": "The general principles, laws, or causes that furnish the rational          "
+        "definition": "The general principles, laws, or causes that furnish the rational explanation of anything."
     },
     {
         "word": "phlegmatic",
@@ -17907,7 +17902,7 @@
     {
         "word": "photometer",
         "type": "n.",
-        "definition": "Any instrument for measuring the intensity of light or comparing the          "
+        "definition": "Any instrument for measuring the intensity of light or comparing the intensities of different lights."
     },
     {
         "word": "photometry",
@@ -17917,7 +17912,7 @@
     {
         "word": "physicist",
         "type": "n.",
-        "definition": "A specialist in the science that treats of the phenomena associated with          "
+        "definition": "A specialist in the science that treats of the phenomena associated with matter and energy."
     },
     {
         "word": "physics",
@@ -17977,7 +17972,7 @@
     {
         "word": "pillory",
         "type": "n.",
-        "definition": "A wooden framework in which an offender is fastened to boards and is exposed to          "
+        "definition": "A wooden framework in which an offender is fastened to boards and is exposed to public ridicule or abuse."
     },
     {
         "word": "pincers",
@@ -18037,7 +18032,7 @@
     {
         "word": "placate",
         "type": "v.",
-        "definition": "To bring from a state of angry or hostile feeling to one of patience or          "
+        "definition": "To bring from a state of angry or hostile feeling to one of patience or good-will."
     },
     {
         "word": "placid",
@@ -18047,7 +18042,7 @@
     {
         "word": "plagiarism",
         "type": "n.",
-        "definition": "The stealing of passages from the writings of another and publishing them as          "
+        "definition": "The stealing of passages from the writings of another and publishing them as one's own."
     },
     {
         "word": "planisphere",
@@ -18057,7 +18052,7 @@
     {
         "word": "plasticity",
         "type": "n.",
-        "definition": "The property of some substances through which the form of the mass can          "
+        "definition": "The property of some substances through which the form of the mass can be altered or molded."
     },
     {
         "word": "platitude",
@@ -18162,7 +18157,7 @@
     {
         "word": "plutocracy",
         "type": "n.",
-        "definition": "A wealthy class in a political community who control the government by means          "
+        "definition": "A wealthy class in a political community who control the government by means of their wealth."
     },
     {
         "word": "pneumatic",
@@ -18217,7 +18212,7 @@
     {
         "word": "pollen",
         "type": "n.",
-        "definition": "The fine dust-like grains or powder formed within the anther of a flowering          "
+        "definition": "The fine dust-like grains or powder formed within the anther of a flowering plant."
     },
     {
         "word": "pollute",
@@ -18277,7 +18272,7 @@
     {
         "word": "pomposity",
         "type": "n.",
-        "definition": "The quality of being marked by an assumed stateliness and impressiveness of          "
+        "definition": "The quality of being marked by an assumed stateliness and impressiveness of manner."
     },
     {
         "word": "pompous",
@@ -18357,7 +18352,7 @@
     {
         "word": "possessive",
         "type": "adj.",
-        "definition": "Pertaining to the having, holding, or detention of property in one's power          "
+        "definition": "Pertaining to the having, holding, or detention of property in one's power or command."
     },
     {
         "word": "possessor",
@@ -18467,7 +18462,7 @@
     {
         "word": "precedential",
         "type": "adj.",
-        "definition": "Of the nature of an instance that may serve as a guide or basis for a          "
+        "definition": "Of the nature of an instance that may serve as a guide or basis for a rule."
     },
     {
         "word": "precession",
@@ -18832,7 +18827,7 @@
     {
         "word": "prevaricate",
         "type": "v.",
-        "definition": "To use ambiguous or evasive language for the purpose of deceiving or          "
+        "definition": "To use ambiguous or evasive language for the purpose of deceiving or misleading."
     },
     {
         "word": "prevention",
@@ -18902,12 +18897,12 @@
     {
         "word": "privateer",
         "type": "n.",
-        "definition": "A vessel owned and officered by private persons, but carrying on maritime          "
+        "definition": "A vessel owned and officered by private persons, but carrying on maritime warfare."
     },
     {
         "word": "privilege",
         "type": "n.",
-        "definition": "A right or immunity not enjoyed by all, or that may be enjoyed only under          "
+        "definition": "A right or immunity not enjoyed by all, or that may be enjoyed only under certain conditions."
     },
     {
         "word": "privity",
@@ -18927,7 +18922,7 @@
     {
         "word": "probation",
         "type": "n.",
-        "definition": "Any proceeding designed to ascertain or test character, qualification, or the          "
+        "definition": "Any proceeding designed to ascertain or test character, qualification, or the like."
     },
     {
         "word": "probe",
@@ -18992,7 +18987,7 @@
     {
         "word": "profession",
         "type": "n.",
-        "definition": "Any calling or occupation involving special mental or other special          "
+        "definition": "Any calling or occupation involving special mental or other special training or education."
     },
     {
         "word": "professor",
@@ -19012,7 +19007,7 @@
     {
         "word": "proficient",
         "type": "adj.",
-        "definition": "Possessing ample and ready knowledge or of skill in any art, science, or          "
+        "definition": "Possessing ample and ready knowledge or of skill in any art, science, or branch of learning."
     },
     {
         "word": "profile",
@@ -19057,12 +19052,12 @@
     {
         "word": "prohibitionist",
         "type": "n.",
-        "definition": "One who favors the prohibition by law of the manufacture and sale of          "
+        "definition": "One who favors the prohibition by law of the manufacture and sale of alcoholic beverages."
     },
     {
         "word": "prohibitory",
         "type": "adj.",
-        "definition": "Involving or equivalent to prohibition, especially of the sale of          "
+        "definition": "Involving or equivalent to prohibition, especially of the sale of alcoholic beverages."
     },
     {
         "word": "projection",
@@ -19262,7 +19257,7 @@
     {
         "word": "Protestant",
         "type": "n.",
-        "definition": "A Christian who denies the authority of the Pope and holds the right of          "
+        "definition": "A Christian who denies the authority of the Pope and holds the right of private judgment in religious matters."
     },
     {
         "word": "protomartyr",
@@ -19277,7 +19272,7 @@
     {
         "word": "protoplasm",
         "type": "n.",
-        "definition": "The substance that forms the principal portion of an animal or vegetable          "
+        "definition": "The substance that forms the principal portion of an animal or vegetable cell."
     },
     {
         "word": "prototype",
@@ -19317,7 +19312,7 @@
     {
         "word": "proverb",
         "type": "n.",
-        "definition": "A brief, pithy saying, condensing in witty or striking form the wisdom of          "
+        "definition": "A brief, pithy saying, condensing in witty or striking form the wisdom of experience."
     },
     {
         "word": "provident",
@@ -19337,7 +19332,7 @@
     {
         "word": "proviso",
         "type": "n.",
-        "definition": "A clause in a contract, will, etc., by which its operation is rendered          "
+        "definition": "A clause in a contract, will, etc., by which its operation is rendered conditional."
     },
     {
         "word": "provocation",
@@ -19472,7 +19467,7 @@
     {
         "word": "purgatory",
         "type": "n.",
-        "definition": "An intermediate state where souls are made fit for paradise or heaven by          "
+        "definition": "An intermediate state where souls are made fit for paradise or heaven by expiatory suffering."
     },
     {
         "word": "purl",
@@ -19502,7 +19497,7 @@
     {
         "word": "putrescent",
         "type": "adj.",
-        "definition": "Undergoing decomposition of animal or vegetable matter accompanied by          "
+        "definition": "Undergoing decomposition of animal or vegetable matter accompanied by a foul odor."
     },
     {
         "word": "pyre",
@@ -19547,7 +19542,7 @@
     {
         "word": "qualify",
         "type": "v.",
-        "definition": "To endow or furnish with requisite ability, character, knowledge, skill, or          "
+        "definition": "To endow or furnish with requisite ability, character, knowledge, skill, or requisite qualities."
     },
     {
         "word": "qualm",
@@ -19567,7 +19562,7 @@
     {
         "word": "quarantine",
         "type": "n.",
-        "definition": "The enforced isolation of any person or place infected with contagious          "
+        "definition": "The enforced isolation of any person or place infected with contagious disease."
     },
     {
         "word": "quarrelsome",
@@ -19597,7 +19592,7 @@
     {
         "word": "quay",
         "type": "n.",
-        "definition": "A wharf or artificial landing-place on the shore of a harbor or projecting into          "
+        "definition": "A wharf or artificial landing-place on the shore of a harbor or projecting into the water."
     },
     {
         "word": "querulous",
@@ -19757,7 +19752,7 @@
     {
         "word": "rationalism",
         "type": "n.",
-        "definition": "The formation of opinions by relying upon reason alone, independently of          "
+        "definition": "The formation of opinions by relying upon reason alone, independently of authority or revelation."
     },
     {
         "word": "raucous",
@@ -19782,7 +19777,7 @@
     {
         "word": "reaction",
         "type": "n.",
-        "definition": "Tendency towards a former, or opposite state of things, as after reform,          "
+        "definition": "Tendency towards a former, or opposite state of things, as after reform, revolution, or a period of progress."
     },
     {
         "word": "reactionary",
@@ -19807,7 +19802,7 @@
     {
         "word": "realism",
         "type": "n.",
-        "definition": "The principle and practice of depicting persons and scenes as they are believed          "
+        "definition": "The principle and practice of depicting persons and scenes as they are believed to be."
     },
     {
         "word": "rearrange",
@@ -19842,7 +19837,7 @@
     {
         "word": "recant",
         "type": "v.",
-        "definition": "To withdraw formally one's belief (in something previously believed or          "
+        "definition": "To withdraw formally one's belief (in something previously believed or maintained)."
     },
     {
         "word": "recapitulate",
@@ -19867,7 +19862,7 @@
     {
         "word": "receptive",
         "type": "adj.",
-        "definition": "Having the capacity, quality, or ability of receiving, as truths or          "
+        "definition": "Having the capacity, quality, or ability of receiving, as truths or impressions."
     },
     {
         "word": "recessive",
@@ -19932,7 +19927,7 @@
     {
         "word": "recognizance",
         "type": "n.",
-        "definition": "An acknowledgment entered into before a court with condition to do some          "
+        "definition": "An acknowledgment entered into before a court with condition to do some specified act."
     },
     {
         "word": "recognize",
@@ -19957,12 +19952,12 @@
     {
         "word": "reconnoiter",
         "type": "v.",
-        "definition": "To make a preliminary examination of for military, surveying, or geological          "
+        "definition": "To make a preliminary examination of for military, surveying, or geological purposes."
     },
     {
         "word": "reconsider",
         "type": "v.",
-        "definition": "To review with care, especially with a view to a reversal of previous          "
+        "definition": "To review with care, especially with a view to a reversal of previous judgment or action."
     },
     {
         "word": "reconstruct",
@@ -20047,7 +20042,7 @@
     {
         "word": "redolence",
         "type": "n.",
-        "definition": "Smelling sweet and agreeable."
+        "definition": "The quality of smelling sweet and agreeable; fragrance."
     },
     {
         "word": "redoubtable",
@@ -20117,12 +20112,12 @@
     {
         "word": "reflection",
         "type": "n.",
-        "definition": "The throwing off or back of light, heat, sound, or any form of energy that          "
+        "definition": "The throwing off or back of light, heat, sound, or any form of energy."
     },
     {
         "word": "reflector",
         "type": "n.",
-        "definition": "A mirror, as of metal, for reflecting light, heat, or sound in a particular          "
+        "definition": "A mirror, as of metal, for reflecting light, heat, or sound in a particular direction."
     },
     {
         "word": "reflexible",
@@ -20197,7 +20192,7 @@
     {
         "word": "regent",
         "type": "n.",
-        "definition": "One who is lawfully deputized to administer the government for the time being in          "
+        "definition": "One who is lawfully deputized to administer the government for the time being."
     },
     {
         "word": "regicide",
@@ -20212,7 +20207,7 @@
     {
         "word": "regimen",
         "type": "n.",
-        "definition": "A systematized order or course of living with reference to food, clothing and          "
+        "definition": "A systematized order or course of living with reference to food, clothing, and habits of life."
     },
     {
         "word": "regiment",
@@ -20342,7 +20337,7 @@
     {
         "word": "reminiscence",
         "type": "n.",
-        "definition": "The calling to mind of incidents within the range of personal knowledge or          "
+        "definition": "The calling to mind of incidents within the range of personal knowledge."
     },
     {
         "word": "reminiscent",
@@ -20377,7 +20372,7 @@
     {
         "word": "remonstrate",
         "type": "v.",
-        "definition": "To present a verbal or written protest to those who have power to right or          "
+        "definition": "To present a verbal or written protest to those who have power to right or redress."
     },
     {
         "word": "remunerate",
@@ -20392,7 +20387,7 @@
     {
         "word": "Renaissance",
         "type": "n.",
-        "definition": "The revival of letters, and then of art, which marks the transition from          "
+        "definition": "The revival of letters, and then of art, which marks the transition from the Middle Ages to the modern world."
     },
     {
         "word": "rendezvous",
@@ -20452,7 +20447,7 @@
     {
         "word": "repentance",
         "type": "n.",
-        "definition": "Sorrow for something done or left undone, with desire to make things right          "
+        "definition": "Sorrow for something done or left undone, with desire to make things right."
     },
     {
         "word": "repertory",
@@ -20482,7 +20477,7 @@
     {
         "word": "replica",
         "type": "n.",
-        "definition": "A duplicate executed by the artist himself, and regarded, equally with the          "
+        "definition": "A duplicate executed by the artist himself, and regarded, equally with the original, as a genuine work."
     },
     {
         "word": "repository",
@@ -20622,7 +20617,7 @@
     {
         "word": "reservoir",
         "type": "n.",
-        "definition": "A receptacle where a quantity of some material, especially of a liquid or          "
+        "definition": "A receptacle where a quantity of some material, especially of a liquid or gas, is collected and stored."
     },
     {
         "word": "residue",
@@ -20665,7 +20660,7 @@
         "definition": "The quality of being able to reinforce sound by sympathetic vibrations."
     },
     {
-        "word": "resonance",
+        "word": "resonant",
         "type": "adj.",
         "definition": "Able to reinforce sound by sympathetic vibrations."
     },
@@ -20747,7 +20742,7 @@
     {
         "word": "retinue",
         "type": "n.",
-        "definition": "The body of persons who attend a person of importance in travel or public          "
+        "definition": "The body of persons who attend a person of importance in travel or public appearances."
     },
     {
         "word": "retort",
@@ -20782,7 +20777,7 @@
     {
         "word": "retroactive",
         "type": "adj.",
-        "definition": "Operative on, affecting, or having reference to past events,          "
+        "definition": "Operative on, affecting, or having reference to past events."
     },
     {
         "word": "retrograde",
@@ -20812,7 +20807,7 @@
     {
         "word": "revelation",
         "type": "n.",
-        "definition": "A disclosing, discovering, or making known of what was before secret,          "
+        "definition": "A disclosing, discovering, or making known of what was before secret, unknown, or concealed."
     },
     {
         "word": "revere",
@@ -20947,7 +20942,7 @@
     {
         "word": "rondo",
         "type": "n.",
-        "definition": "A musical composition during which the first part or subject is repeated several          "
+        "definition": "A musical composition during which the first part or subject is repeated several times."
     },
     {
         "word": "rookery",
@@ -21092,7 +21087,7 @@
     {
         "word": "sanctimonious",
         "type": "adj.",
-        "definition": "Making an ostentatious display or hypocritical pretense of holiness or          "
+        "definition": "Making an ostentatious display or hypocritical pretense of holiness or piety."
     },
     {
         "word": "sanction",
@@ -21172,7 +21167,7 @@
     {
         "word": "satiric",
         "type": "adj.",
-        "definition": "Resembling poetry, in which vice, incapacity ,or corruption is held up to          "
+        "definition": "Resembling poetry, in which vice, incapacity, or corruption is held up to ridicule."
     },
     {
         "word": "satirize",
@@ -21302,12 +21297,12 @@
     {
         "word": "secede",
         "type": "v.",
-        "definition": "To withdraw from union or association, especially from a political or religious          "
+        "definition": "To withdraw from union or association, especially from a political or religious body."
     },
     {
         "word": "secession",
         "type": "n.",
-        "definition": "Voluntary withdrawal from fellowship, especially from political or religious          "
+        "definition": "Voluntary withdrawal from fellowship, especially from political or religious fellowship."
     },
     {
         "word": "seclude",
@@ -21342,7 +21337,7 @@
     {
         "word": "secretary",
         "type": "n.",
-        "definition": "One who attends to correspondence, keeps records. or does other writing for          "
+        "definition": "One who attends to correspondence, keeps records, or does other writing for another."
     },
     {
         "word": "secretive",
@@ -21372,7 +21367,7 @@
     {
         "word": "seditious",
         "type": "adj.",
-        "definition": "Promotive of conduct directed against public order and the tranquillity of          "
+        "definition": "Promotive of conduct directed against public order and the tranquillity of the state."
     },
     {
         "word": "seduce",
@@ -21447,7 +21442,7 @@
     {
         "word": "seminar",
         "type": "n.",
-        "definition": "Any assemblage of pupils for real research in some specific study under a          "
+        "definition": "Any assemblage of pupils for real research in some specific study under a teacher."
     },
     {
         "word": "seminary",
@@ -21497,7 +21492,7 @@
     {
         "word": "sentence",
         "type": "n.",
-        "definition": "A related group of words containing a subject and a predicate and expressing a          "
+        "definition": "A related group of words containing a subject and a predicate and expressing a complete thought."
     },
     {
         "word": "sentience",
@@ -21552,7 +21547,7 @@
     {
         "word": "sequence",
         "type": "n.",
-        "definition": "The order in which a number or persons, things, or events follow one another          "
+        "definition": "The order in which a number or persons, things, or events follow one another."
     },
     {
         "word": "sequent",
@@ -21577,7 +21572,7 @@
     {
         "word": "sergeant-at-arms",
         "type": "n.",
-        "definition": "An executive officer in legislative bodies who enforces the orders of          "
+        "definition": "An executive officer in legislative bodies who enforces the orders of the presiding officer."
     },
     {
         "word": "sergeant-major",
@@ -21762,7 +21757,7 @@
     {
         "word": "siren",
         "type": "n.",
-        "definition": "A sea-nymph, described by Homer as dwelling between the island of Circe and          "
+        "definition": "A sea-nymph, described by Homer as dwelling between the island of Circe and Scylla."
     },
     {
         "word": "sirocco",
@@ -21797,7 +21792,7 @@
     {
         "word": "sleight",
         "type": "n.",
-        "definition": "A trick or feat so deftly done that the manner of performance escapes          "
+        "definition": "A trick or feat so deftly done that the manner of performance escapes observation."
     },
     {
         "word": "slight",
@@ -21827,7 +21822,7 @@
     {
         "word": "socialist",
         "type": "adj.",
-        "definition": "One who advocates reconstruction of society by collective ownership of land          "
+        "definition": "One who advocates reconstruction of society by collective ownership of land and capital."
     },
     {
         "word": "sociology",
@@ -21922,7 +21917,7 @@
     {
         "word": "sonnet",
         "type": "n.",
-        "definition": "A poem of fourteen decasyllabic or octosyllabiclines expressing two successive          "
+        "definition": "A poem of fourteen decasyllabic or octosyllabic lines expressing two successive parts."
     },
     {
         "word": "sonorous",
@@ -21937,7 +21932,7 @@
     {
         "word": "sophism",
         "type": "n.",
-        "definition": "A false argument understood to be such by the reasoner himself and          "
+        "definition": "A false argument understood to be such by the reasoner himself and designed to deceive."
     },
     {
         "word": "sophistical",
@@ -21992,7 +21987,7 @@
     {
         "word": "specialize",
         "type": "v.",
-        "definition": "To assume an individual or specific character, or adopt a singular or          "
+        "definition": "To assume an individual or specific character, or adopt a singular or specific course of action."
     },
     {
         "word": "specialty",
@@ -22042,7 +22037,7 @@
     {
         "word": "speculator",
         "type": "n.",
-        "definition": "One who makes an investment that involves a risk of loss, but also a chance          "
+        "definition": "One who makes an investment that involves a risk of loss, but also a chance of profit."
     },
     {
         "word": "sphericity",
@@ -22072,7 +22067,7 @@
     {
         "word": "spontaneous",
         "type": "adj.",
-        "definition": "Arising from inherent qualities or tendencies without external efficient          "
+        "definition": "Arising from inherent qualities or tendencies without external efficient cause."
     },
     {
         "word": "sprightly",
@@ -22137,7 +22132,7 @@
     {
         "word": "stanza",
         "type": "n.",
-        "definition": "A group of rimed lines, usually forming one of a series of similar divisions in          "
+        "definition": "A group of rimed lines, usually forming one of a series of similar divisions in a poem."
     },
     {
         "word": "statecraft",
@@ -22152,7 +22147,7 @@
     {
         "word": "statics",
         "type": "n.",
-        "definition": "The branch of mechanics that treats of the relations that subsist among forces          "
+        "definition": "The branch of mechanics that treats of the relations that subsist among forces in equilibrium."
     },
     {
         "word": "stationary",
@@ -22212,7 +22207,7 @@
     {
         "word": "stigma",
         "type": "n.",
-        "definition": "A mark of infamy or token of disgrace attaching to a person as the result of          "
+        "definition": "A mark of infamy or token of disgrace attaching to a person as the result of misconduct."
     },
     {
         "word": "stiletto",
@@ -22242,12 +22237,12 @@
     {
         "word": "stipend",
         "type": "n.",
-        "definition": "A definite amount paid at stated periods in compensation for services or as an          "
+        "definition": "A definite amount paid at stated periods in compensation for services or as an allowance."
     },
     {
         "word": "Stoicism",
         "type": "n.",
-        "definition": "The principles or the practice of the Stoics-being very even tempered in          "
+        "definition": "The principles or the practice of the Stoics-being very even tempered in pain or pleasure."
     },
     {
         "word": "stolid",
@@ -22332,7 +22327,7 @@
     {
         "word": "subconscious",
         "type": "adj.",
-        "definition": "Being or occurring in the mind, but without attendant consciousness or          "
+        "definition": "Being or occurring in the mind, but without attendant consciousness."
     },
     {
         "word": "subjacent",
@@ -22407,7 +22402,7 @@
     {
         "word": "subservience",
         "type": "n.",
-        "definition": "The quality, character, or condition of being servilely following          "
+        "definition": "The quality, character, or condition of being servilely submissive."
     },
     {
         "word": "subservient",
@@ -22602,7 +22597,7 @@
     {
         "word": "superintendent",
         "type": "n.",
-        "definition": "One who has the charge and direction of, especially of some work or          "
+        "definition": "One who has the charge and direction of, especially of some work or movement."
     },
     {
         "word": "superlative",
@@ -22712,7 +22707,7 @@
     {
         "word": "surrogate",
         "type": "n.",
-        "definition": "One who or that which is substituted for or appointed to act in place of          "
+        "definition": "One who or that which is substituted for or appointed to act in place of another."
     },
     {
         "word": "surround",
@@ -22932,7 +22927,7 @@
     {
         "word": "tapestry",
         "type": "n.",
-        "definition": "A fabric to which a pattern is applied with a needle, designed for ornamental          "
+        "definition": "A fabric to which a pattern is applied with a needle, designed for ornamental hangings."
     },
     {
         "word": "tarnish",
@@ -22972,7 +22967,7 @@
     {
         "word": "technography",
         "type": "n.",
-        "definition": "The scientific description or study of human arts and industries in their          "
+        "definition": "The scientific description or study of human arts and industries in their historical development and relations."
     },
     {
         "word": "technology",
@@ -22997,7 +22992,7 @@
     {
         "word": "telescope",
         "type": "v.",
-        "definition": "To drive together so that one slides into the another like the sections of a          "
+        "definition": "To drive together so that one slides into the another like the sections of a portable telescope."
     },
     {
         "word": "telltale",
@@ -23047,12 +23042,12 @@
     {
         "word": "tendency",
         "type": "n.",
-        "definition": "Direction or inclination, as toward some objector end."
+        "definition": "Direction or inclination, as toward some object or end."
     },
     {
         "word": "tenet",
         "type": "n.",
-        "definition": "Any opinion, principle, dogma, or doctrine that a person believes or maintains as          "
+        "definition": "Any opinion, principle, dogma, or doctrine that a person believes or maintains as true."
     },
     {
         "word": "tenor",
@@ -23112,7 +23107,7 @@
     {
         "word": "territorial",
         "type": "adj.",
-        "definition": "Pertaining to the domain over which a sovereign state exercises          "
+        "definition": "Pertaining to the domain over which a sovereign state exercises authority."
     },
     {
         "word": "terse",
@@ -23172,7 +23167,7 @@
     {
         "word": "theoretical",
         "type": "adj.",
-        "definition": "Directed toward knowledge for its own sake without respect to          "
+        "definition": "Directed toward knowledge for its own sake without respect to practical application."
     },
     {
         "word": "theorist",
@@ -23312,7 +23307,7 @@
     {
         "word": "topography",
         "type": "n.",
-        "definition": "The art of representing on a map the physical features of any locality or          "
+        "definition": "The art of representing on a map the physical features of any locality or region."
     },
     {
         "word": "torpor",
@@ -23617,7 +23612,7 @@
     {
         "word": "trestle",
         "type": "n.",
-        "definition": "An open braced framework for supporting the horizontal stringers of a          "
+        "definition": "An open braced framework for supporting the horizontal stringers of a bridge or table."
     },
     {
         "word": "triad",
@@ -23627,7 +23622,7 @@
     {
         "word": "tribune",
         "type": "n.",
-        "definition": "Any champion of the rights and liberties of the people: often used as the name          "
+        "definition": "Any champion of the rights and liberties of the people: often used as the name of a newspaper."
     },
     {
         "word": "trickery",
@@ -23687,7 +23682,7 @@
     {
         "word": "tripod",
         "type": "n.",
-        "definition": "A three-legged stand, usually hinged near the top, for supporting some          "
+        "definition": "A three-legged stand, usually hinged near the top, for supporting some object."
     },
     {
         "word": "trisect",
@@ -23827,7 +23822,7 @@
     {
         "word": "ultramontane",
         "type": "adj.",
-        "definition": "Beyond the mountains, especially beyond the Alps (that is, on their          "
+        "definition": "Beyond the mountains, especially beyond the Alps (that is, on their southern side)."
     },
     {
         "word": "umbrage",
@@ -23922,7 +23917,7 @@
     {
         "word": "underexposed",
         "type": "adj.",
-        "definition": "Insufficiently exposed for proper or full development, as negatives in          "
+        "definition": "Insufficiently exposed for proper or full development, as negatives in photography."
     },
     {
         "word": "undergarment",
@@ -23987,7 +23982,7 @@
     {
         "word": "underwrite",
         "type": "v.",
-        "definition": "To issue or be party to the issue of a          "
+        "definition": "To issue or be party to the issue of a policy of insurance."
     },
     {
         "word": "undue",
@@ -24202,12 +24197,12 @@
     {
         "word": "usury",
         "type": "n.",
-        "definition": "The demanding for the use of money as a loan, a rate of interest beyond what is          "
+        "definition": "The demanding for the use of money as a loan, a rate of interest beyond what is allowed by law."
     },
     {
         "word": "utilitarianism",
         "type": "n.",
-        "definition": "The ethical doctrine that actions are right because they are useful or          "
+        "definition": "The ethical doctrine that actions are right because they are useful or tend to promote happiness."
     },
     {
         "word": "utility",
@@ -24272,7 +24267,7 @@
     {
         "word": "valedictorian",
         "type": "n.",
-        "definition": "Student who delivers an address at graduating exercises of an educational          "
+        "definition": "Student who delivers an address at graduating exercises of an educational institution."
     },
     {
         "word": "valedictory",
@@ -24312,7 +24307,7 @@
     {
         "word": "variant",
         "type": "n.",
-        "definition": "A thing that differs from another in form only, being the same in essence or          "
+        "definition": "A thing that differs from another in form only, being the same in essence or substance."
     },
     {
         "word": "variation",
@@ -24342,7 +24337,7 @@
     {
         "word": "vegetarian",
         "type": "n.",
-        "definition": "One who believes in the theory that man's food should be exclusively          "
+        "definition": "One who believes in the theory that man's food should be exclusively of vegetable origin."
     },
     {
         "word": "vegetate",
@@ -24502,7 +24497,7 @@
     {
         "word": "versatile",
         "type": "adj.",
-        "definition": "Having an aptitude for applying oneself to new and varied tasks or to          "
+        "definition": "Having an aptitude for applying oneself to new and varied tasks or to different subjects."
     },
     {
         "word": "version",
@@ -24547,12 +24542,12 @@
     {
         "word": "viceroy",
         "type": "n.",
-        "definition": "A ruler acting with royal authority in place of the sovereign in a colony or          "
+        "definition": "A ruler acting with royal authority in place of the sovereign in a colony or province."
     },
     {
         "word": "vicissitude",
         "type": "n.",
-        "definition": "A change, especially a complete change, of condition or circumstances, as          "
+        "definition": "A change, especially a complete change, of condition or circumstances, as of fortune."
     },
     {
         "word": "vie",
@@ -24667,7 +24662,7 @@
     {
         "word": "viscount",
         "type": "n.",
-        "definition": "In England, a title of nobility, ranking fourth in the order of British          "
+        "definition": "In England, a title of nobility, ranking fourth in the order of British peerage."
     },
     {
         "word": "vista",
@@ -24777,7 +24772,7 @@
     {
         "word": "voluptuous",
         "type": "adj.",
-        "definition": "having fullness of beautiful form, as a woman, with or without sensuous or          "
+        "definition": "having fullness of beautiful form, as a woman, with or without sensuous or sensual charm."
     },
     {
         "word": "voracious",
@@ -24787,7 +24782,7 @@
     {
         "word": "vortex",
         "type": "n.",
-        "definition": "A mass of rotating or whirling fluid, especially when sucked spirally toward the          "
+        "definition": "A mass of rotating or whirling fluid, especially when sucked spirally toward the center."
     },
     {
         "word": "votary",
@@ -24862,7 +24857,7 @@
     {
         "word": "wean",
         "type": "v.",
-        "definition": "To transfer (the young) from dependence on mother's milk to another form of          "
+        "definition": "To transfer (the young) from dependence on mother's milk to another form of nourishment."
     },
     {
         "word": "wearisome",
@@ -24931,8 +24926,8 @@
     },
     {
         "word": "wield",
-        "type": "v.",
-        "definition": "To use, control, or manage, as a weapon, or instrument, especially with full          "
+        "type": "V.",
+        "definition": "To use, control, or manage, as a weapon, or instrument, especially with full command."
     },
     {
         "word": "wile",
@@ -25047,7 +25042,7 @@
     {
         "word": "zealot",
         "type": "n.",
-        "definition": "One who espouses a cause or pursues an object in an immoderately partisan          "
+        "definition": "One who espouses a cause or pursues an object in an immoderately partisan manner."
     },
     {
         "word": "zeitgeist",
